@@ -24,7 +24,7 @@
                 "open_issues": 238,
                 "owner": "ReVanced",
                 "repo": "revanced-manager",
-                "stars": 30306,
+                "stars": 30320,
                 "topics": [
                   "android",
                   "jetpack-compose",
@@ -52,7 +52,7 @@
                 "open_issues": 38,
                 "owner": "ReVanced",
                 "repo": "GmsCore",
-                "stars": 4835,
+                "stars": 4837,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:26:15.028Z"
@@ -101,7 +101,7 @@
                 "open_issues": 56,
                 "owner": "ReVanced",
                 "repo": "revanced-patcher",
-                "stars": 3563,
+                "stars": 3565,
                 "topics": [
                   "aapt",
                   "android",
@@ -133,7 +133,7 @@
                 "open_issues": 15,
                 "owner": "ReVanced",
                 "repo": "revanced-cli",
-                "stars": 1597,
+                "stars": 1598,
                 "topics": [
                   "cli",
                   "manager",
@@ -426,11 +426,11 @@
                 "id": 1104751416,
                 "language": "Kotlin",
                 "license": "GPL-3.0",
-                "last_commit": "2026-12-02T00:18:15Z",
-                "open_issues": 12,
+                "last_commit": "2026-12-03T09:03:45Z",
+                "open_issues": 9,
                 "owner": "MorpheApp",
                 "repo": "morphe-manager",
-                "stars": 11087,
+                "stars": 11132,
                 "topics": [
                   "android",
                   "apk",
@@ -455,11 +455,11 @@
                 "id": 725874642,
                 "language": "Java",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-01T01:19:51Z",
+                "last_commit": "2026-12-02T10:19:15Z",
                 "open_issues": 31,
                 "owner": "MorpheApp",
                 "repo": "MicroG-RE",
-                "stars": 6749,
+                "stars": 6766,
                 "topics": [
                   "android",
                   "microg",
@@ -480,11 +480,11 @@
                 "id": 1104583075,
                 "language": "Java",
                 "license": "GPL-3.0",
-                "last_commit": "2026-12-02T03:49:20Z",
-                "open_issues": 572,
+                "last_commit": "2026-12-03T10:32:26Z",
+                "open_issues": 569,
                 "owner": "MorpheApp",
                 "repo": "morphe-patches",
-                "stars": 5307,
+                "stars": 5343,
                 "topics": [
                   "android",
                   "morphe"
@@ -504,11 +504,11 @@
                 "id": 1104582686,
                 "language": "Kotlin",
                 "license": "GPL-3.0",
-                "last_commit": "2026-12-01T00:28:31Z",
-                "open_issues": 12,
+                "last_commit": "2026-12-03T08:59:38Z",
+                "open_issues": 9,
                 "owner": "MorpheApp",
                 "repo": "morphe-desktop",
-                "stars": 881,
+                "stars": 886,
                 "topics": [
                   "android",
                   "apk",
@@ -530,7 +530,7 @@
                 "id": 1104582111,
                 "language": "Kotlin",
                 "license": "GPL-3.0",
-                "last_commit": "2026-12-01T20:49:32Z",
+                "last_commit": "2026-12-03T08:54:44Z",
                 "open_issues": 8,
                 "owner": "MorpheApp",
                 "repo": "morphe-patcher",
@@ -577,7 +577,7 @@
                 "id": 1106401682,
                 "language": "Kotlin",
                 "license": "GPL-3.0",
-                "last_commit": "2026-12-01T18:56:59Z",
+                "last_commit": "2026-12-03T08:57:04Z",
                 "open_issues": 1,
                 "owner": "MorpheApp",
                 "repo": "morphe-patches-template",
@@ -602,8 +602,8 @@
                 "id": 1197972078,
                 "language": "Java",
                 "license": "GPL-3.0",
-                "last_commit": "2026-12-01T22:23:26Z",
-                "open_issues": 2,
+                "last_commit": "2026-12-03T09:24:41Z",
+                "open_issues": 0,
                 "owner": "MorpheApp",
                 "repo": "morphe-patches-library",
                 "stars": 41,
@@ -624,7 +624,7 @@
                 "language": "JavaScript",
                 "license": null,
                 "last_commit": "2026-12-01T22:41:24Z",
-                "open_issues": 3,
+                "open_issues": 2,
                 "owner": "MorpheApp",
                 "repo": "morphe-website",
                 "stars": 32,
@@ -744,11 +744,11 @@
                 "id": 1232773115,
                 "language": "Kotlin",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-12-02T01:52:02Z",
+                "last_commit": "2026-12-02T18:12:46Z",
                 "open_issues": 0,
                 "owner": "Reseam",
                 "repo": "manager",
-                "stars": 139,
+                "stars": 145,
                 "topics": []
               },
               "first_seen": "2026-10-25T13:23:49.849Z"
@@ -765,11 +765,11 @@
                 "id": 1214513718,
                 "language": "Rust",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-12-02T01:49:23Z",
+                "last_commit": "2026-12-03T09:05:43Z",
                 "open_issues": 0,
                 "owner": "Reseam",
                 "repo": "reseam",
-                "stars": 112,
+                "stars": 115,
                 "topics": []
               },
               "first_seen": "2026-10-25T13:23:49.849Z"
@@ -786,11 +786,11 @@
                 "id": 1214514843,
                 "language": "Kotlin",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-12-02T01:44:57Z",
+                "last_commit": "2026-12-03T04:48:46Z",
                 "open_issues": 0,
                 "owner": "Reseam",
                 "repo": "patches",
-                "stars": 62,
+                "stars": 63,
                 "topics": []
               },
               "first_seen": "2026-10-25T13:23:49.849Z"
@@ -903,7 +903,7 @@
             "open_issues": 99,
             "owner": "thedjchi",
             "repo": "Shizuku",
-            "stars": 7183,
+            "stars": 7201,
             "topics": []
           },
           "first_seen": "2026-08-28T20:26:15.028Z"
@@ -924,7 +924,7 @@
             "open_issues": 1,
             "owner": "KobeW50",
             "repo": "ReVanced-Documentation",
-            "stars": 663,
+            "stars": 662,
             "topics": []
           },
           "first_seen": "2026-08-28T20:26:15.028Z"
@@ -988,11 +988,11 @@
                 "id": 1104751416,
                 "language": "Kotlin",
                 "license": "GPL-3.0",
-                "last_commit": "2026-12-02T00:18:15Z",
-                "open_issues": 12,
+                "last_commit": "2026-12-03T09:03:45Z",
+                "open_issues": 9,
                 "owner": "MorpheApp",
                 "repo": "morphe-manager",
-                "stars": 11087,
+                "stars": 11132,
                 "topics": [
                   "android",
                   "apk",
@@ -1103,11 +1103,11 @@
             "id": 1278644333,
             "language": "Java",
             "license": null,
-            "last_commit": "2026-12-01T15:19:45Z",
+            "last_commit": "2026-12-02T21:14:10Z",
             "open_issues": 3,
             "owner": "rushiforai",
             "repo": "morphe-archive",
-            "stars": 51,
+            "stars": 52,
             "topics": []
           },
           "first_seen": "2026-08-28T20:26:15.028Z"
@@ -1153,11 +1153,11 @@
                 "id": 1219854771,
                 "language": "Kotlin",
                 "license": "MIT",
-                "last_commit": "2026-12-02T06:03:13Z",
-                "open_issues": 1,
+                "last_commit": "2026-12-03T09:02:57Z",
+                "open_issues": 0,
                 "owner": "nvbangg",
                 "repo": "awesome-morphe",
-                "stars": 546,
+                "stars": 552,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -1275,7 +1275,7 @@
                 "open_issues": 4,
                 "owner": "Paresh-Maheshwari",
                 "repo": "patch-explorer",
-                "stars": 70,
+                "stars": 73,
                 "topics": [
                   "morphe",
                   "patch-bundles",
@@ -1339,11 +1339,11 @@
             "id": 750390942,
             "language": "Java",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-02T05:37:36Z",
-            "open_issues": 232,
+            "last_commit": "2026-12-03T00:18:25Z",
+            "open_issues": 234,
             "owner": "crimera",
             "repo": "piko",
-            "stars": 6172,
+            "stars": 6189,
             "topics": [
               "morphe",
               "morphe-patches"
@@ -1364,10 +1364,10 @@
             "language": "Kotlin",
             "license": "GPL-3.0",
             "last_commit": "2026-04-29T02:06:27Z",
-            "open_issues": 54,
+            "open_issues": 55,
             "owner": "BiliRoamingX",
             "repo": "BiliRoamingX",
-            "stars": 3953,
+            "stars": 3952,
             "topics": [
               "android",
               "bilibili",
@@ -1453,11 +1453,11 @@
             "id": 755598410,
             "language": "Java",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-01T19:44:45Z",
-            "open_issues": 98,
+            "last_commit": "2026-12-02T15:11:30Z",
+            "open_issues": 93,
             "owner": "anddea",
             "repo": "revanced-patches",
-            "stars": 1961,
+            "stars": 1965,
             "topics": []
           },
           "first_seen": "2026-08-28T20:26:15.028Z"
@@ -1474,11 +1474,11 @@
             "id": 1373922460,
             "language": "Java",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-02T03:35:14Z",
-            "open_issues": 71,
+            "last_commit": "2026-12-02T09:08:01Z",
+            "open_issues": 75,
             "owner": "Akshayykadam",
             "repo": "PixelBoard",
-            "stars": 1918,
+            "stars": 1944,
             "topics": [
               "ai-writing-tools",
               "android",
@@ -1517,7 +1517,7 @@
             "open_issues": 38,
             "owner": "RookieEnough",
             "repo": "De-Vanced",
-            "stars": 1374,
+            "stars": 1379,
             "topics": []
           },
           "first_seen": "2026-08-28T20:26:15.028Z"
@@ -1534,11 +1534,11 @@
             "id": 1203550123,
             "language": "Java",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-02T05:21:35Z",
+            "last_commit": "2026-12-02T20:57:43Z",
             "open_issues": 20,
             "owner": "jasonwu1994",
             "repo": "Gboard-patches",
-            "stars": 1239,
+            "stars": 1252,
             "topics": [
               "android",
               "gboard",
@@ -1562,10 +1562,10 @@
             "language": "Kotlin",
             "license": "GPL-3.0",
             "last_commit": "2026-12-01T13:47:27Z",
-            "open_issues": 241,
+            "open_issues": 242,
             "owner": "rushiforai",
             "repo": "morphe-patches",
-            "stars": 1115,
+            "stars": 1116,
             "topics": []
           },
           "first_seen": "2026-08-28T20:26:15.028Z"
@@ -1582,8 +1582,8 @@
             "id": 1127001316,
             "language": "Java",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-01T20:06:39Z",
-            "open_issues": 25,
+            "last_commit": "2026-12-03T00:46:07Z",
+            "open_issues": 22,
             "owner": "wchill",
             "repo": "patcheddit",
             "stars": 875,
@@ -1650,10 +1650,41 @@
             "open_issues": 0,
             "owner": "crimera",
             "repo": "piko-newx",
-            "stars": 680,
+            "stars": 681,
             "topics": []
           },
           "first_seen": "2026-09-20T13:14:20.476Z"
+        },
+        {
+          "node_type": "item",
+          "title": "HushFacebook",
+          "description": "SysAdminDoc/HushFacebook",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Hushfacebook Morphe patches for Facebook. Hide ads, suggested posts, save videos and photos, tune playback and Reels, and use a focused Marketplace mode, and much more.",
+            "homepage": "https://github.com/SysAdminDoc/Hushfacebook/releases/latest",
+            "id": 1386442796,
+            "language": "Java",
+            "license": "GPL-3.0",
+            "last_commit": "2026-12-03T08:47:49Z",
+            "open_issues": 87,
+            "owner": "SysAdminDoc",
+            "repo": "HushFacebook",
+            "stars": 626,
+            "topics": [
+              "ad-blocker",
+              "android",
+              "customization",
+              "facebook",
+              "morphe",
+              "morphe-patches",
+              "patches",
+              "privacy",
+              "revanced"
+            ]
+          },
+          "first_seen": "2026-09-26T13:24:39.871Z"
         },
         {
           "node_type": "item",
@@ -1695,37 +1726,6 @@
         },
         {
           "node_type": "item",
-          "title": "HushFacebook",
-          "description": "SysAdminDoc/HushFacebook",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Hushfacebook Morphe patches for Facebook. Hide ads, suggested posts, save videos and photos, tune playback and Reels, and use a focused Marketplace mode, and much more.",
-            "homepage": "https://github.com/SysAdminDoc/Hushfacebook/releases/latest",
-            "id": 1386442796,
-            "language": "Java",
-            "license": "GPL-3.0",
-            "last_commit": "2026-12-02T02:40:04Z",
-            "open_issues": 81,
-            "owner": "SysAdminDoc",
-            "repo": "HushFacebook",
-            "stars": 619,
-            "topics": [
-              "ad-blocker",
-              "android",
-              "customization",
-              "facebook",
-              "morphe",
-              "morphe-patches",
-              "patches",
-              "privacy",
-              "revanced"
-            ]
-          },
-          "first_seen": "2026-09-26T13:24:39.871Z"
-        },
-        {
-          "node_type": "item",
           "title": "HushGram",
           "description": "SysAdminDoc/HushGram",
           "children": [],
@@ -1736,11 +1736,11 @@
             "id": 1396702546,
             "language": "Java",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-02T06:09:51Z",
-            "open_issues": 171,
+            "last_commit": "2026-12-03T09:38:18Z",
+            "open_issues": 155,
             "owner": "SysAdminDoc",
             "repo": "HushGram",
-            "stars": 536,
+            "stars": 541,
             "topics": [
               "ad-blocker",
               "android",
@@ -1766,11 +1766,11 @@
             "id": 1303692775,
             "language": "Java",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-02T06:09:23Z",
-            "open_issues": 26,
+            "last_commit": "2026-12-03T07:18:25Z",
+            "open_issues": 15,
             "owner": "hxreborn",
             "repo": "morphe-patches",
-            "stars": 498,
+            "stars": 505,
             "topics": [
               "adblock",
               "amoled",
@@ -1823,11 +1823,11 @@
             "id": 1358094656,
             "language": "Java",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-02T05:59:55Z",
-            "open_issues": 66,
+            "last_commit": "2026-12-03T03:58:11Z",
+            "open_issues": 67,
             "owner": "SysAdminDoc",
             "repo": "HushFeed",
-            "stars": 474,
+            "stars": 479,
             "topics": [
               "android",
               "customization",
@@ -1855,10 +1855,10 @@
             "language": "Java",
             "license": "GPL-3.0",
             "last_commit": "2026-11-30T16:51:26Z",
-            "open_issues": 196,
+            "open_issues": 195,
             "owner": "bearinmindcat",
             "repo": "morphe-patches",
-            "stars": 424,
+            "stars": 428,
             "topics": []
           },
           "first_seen": "2026-09-26T13:24:39.871Z"
@@ -1879,7 +1879,7 @@
             "open_issues": 21,
             "owner": "brosssh",
             "repo": "morphe-patches",
-            "stars": 353,
+            "stars": 356,
             "topics": []
           },
           "first_seen": "2026-08-28T20:26:15.028Z"
@@ -1896,11 +1896,11 @@
             "id": 1241018623,
             "language": "JavaScript",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-01T23:34:07Z",
+            "last_commit": "2026-12-02T19:17:11Z",
             "open_issues": 7,
             "owner": "ajstrick81",
             "repo": "morphe-androidtv-patches",
-            "stars": 338,
+            "stars": 343,
             "topics": []
           },
           "first_seen": "2026-08-28T20:26:15.028Z"
@@ -1921,7 +1921,7 @@
             "open_issues": 32,
             "owner": "jkennethcarino",
             "repo": "adobo",
-            "stars": 319,
+            "stars": 321,
             "topics": [
               "adblocking",
               "android",
@@ -1951,11 +1951,11 @@
             "id": 1376321176,
             "language": "Smali",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-23T06:30:39Z",
-            "open_issues": 48,
+            "last_commit": "2026-12-03T08:54:12Z",
+            "open_issues": 42,
             "owner": "Akshayykadam",
             "repo": "Pixel-Camera",
-            "stars": 298,
+            "stars": 304,
             "topics": [
               "gcam",
               "google",
@@ -1981,7 +1981,7 @@
             "open_issues": 33,
             "owner": "arandomhooman",
             "repo": "hoomans-morphe-patches",
-            "stars": 289,
+            "stars": 288,
             "topics": []
           },
           "first_seen": "2026-08-28T20:26:15.028Z"
@@ -1999,10 +1999,10 @@
             "language": "Java",
             "license": "GPL-3.0",
             "last_commit": "2026-11-30T06:04:53Z",
-            "open_issues": 89,
+            "open_issues": 99,
             "owner": "SysAdminDoc",
             "repo": "HushMessenger",
-            "stars": 270,
+            "stars": 271,
             "topics": [
               "android",
               "facebook",
@@ -2051,7 +2051,7 @@
             "open_issues": 4,
             "owner": "wchill",
             "repo": "rvx-morphed",
-            "stars": 236,
+            "stars": 239,
             "topics": []
           },
           "first_seen": "2026-08-28T20:26:15.028Z"
@@ -2072,7 +2072,7 @@
             "open_issues": 66,
             "owner": "VenusIsJaded",
             "repo": "Venus-Patches",
-            "stars": 220,
+            "stars": 222,
             "topics": []
           },
           "first_seen": "2026-10-11T15:08:26.160Z"
@@ -2111,7 +2111,7 @@
             "language": "Java",
             "license": "GPL-3.0",
             "last_commit": "2026-11-25T08:59:08Z",
-            "open_issues": 46,
+            "open_issues": 48,
             "owner": "SysAdminDoc",
             "repo": "HushTelegram",
             "stars": 213,
@@ -2145,7 +2145,7 @@
             "open_issues": 22,
             "owner": "AmpleReVanced",
             "repo": "revanced-patches",
-            "stars": 205,
+            "stars": 206,
             "topics": [
               "android",
               "chzzk",
@@ -2192,7 +2192,7 @@
             "id": 1220932653,
             "language": "Java",
             "license": null,
-            "last_commit": "2026-12-02T04:43:42Z",
+            "last_commit": "2026-12-03T05:19:16Z",
             "open_issues": 14,
             "owner": "The412Banner",
             "repo": "bannerhub-revanced",
@@ -2213,8 +2213,8 @@
             "id": 1310559238,
             "language": "Kotlin",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-01T14:06:37Z",
-            "open_issues": 5,
+            "last_commit": "2026-12-02T13:42:57Z",
+            "open_issues": 4,
             "owner": "andrewliang25",
             "repo": "morphe-patches",
             "stars": 171,
@@ -2240,11 +2240,11 @@
             "id": 1367783330,
             "language": "Java",
             "license": null,
-            "last_commit": "2026-12-02T02:04:15Z",
-            "open_issues": 3,
+            "last_commit": "2026-12-03T10:42:02Z",
+            "open_issues": 2,
             "owner": "Akash-Sriram",
             "repo": "morphe-google-photos",
-            "stars": 166,
+            "stars": 170,
             "topics": [
               "amoled-theme",
               "dcim-backup",
@@ -2277,10 +2277,10 @@
             "language": "Java",
             "license": "GPL-3.0",
             "last_commit": "2026-11-26T18:57:17Z",
-            "open_issues": 7,
+            "open_issues": 8,
             "owner": "spicetify",
             "repo": "morphe-patches",
-            "stars": 164,
+            "stars": 167,
             "topics": []
           },
           "first_seen": "2026-09-18T13:11:38.802Z"
@@ -2301,7 +2301,7 @@
             "open_issues": 31,
             "owner": "binarymend",
             "repo": "morphe-patches",
-            "stars": 155,
+            "stars": 158,
             "topics": []
           },
           "first_seen": "2026-08-28T20:26:15.028Z"
@@ -2339,11 +2339,11 @@
             "id": 1329734561,
             "language": "Kotlin",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-01T23:11:32Z",
-            "open_issues": 17,
+            "last_commit": "2026-12-02T06:29:26Z",
+            "open_issues": 21,
             "owner": "heval99",
             "repo": "Heval-Morphe-Patches",
-            "stars": 132,
+            "stars": 134,
             "topics": []
           },
           "first_seen": "2026-08-28T20:26:15.028Z"
@@ -2360,11 +2360,11 @@
             "id": 1329734561,
             "language": "Kotlin",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-01T23:11:32Z",
-            "open_issues": 17,
+            "last_commit": "2026-12-02T06:29:26Z",
+            "open_issues": 21,
             "owner": "heval99",
             "repo": "Heval-Morphe-Patches",
-            "stars": 132,
+            "stars": 134,
             "topics": []
           },
           "first_seen": "2026-08-28T20:26:15.028Z"
@@ -2478,6 +2478,58 @@
         },
         {
           "node_type": "item",
+          "title": "loki-patches",
+          "description": "lokesh-sparrow/loki-patches",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Your apps. Your rules. Open-source Morphe patches for Android: less clutter, more privacy, and one Loki Patches menu in every app.",
+            "homepage": null,
+            "id": 1444704401,
+            "language": "Java",
+            "license": "GPL-3.0",
+            "last_commit": "2026-12-02T10:07:10Z",
+            "open_issues": 11,
+            "owner": "lokesh-sparrow",
+            "repo": "loki-patches",
+            "stars": 112,
+            "topics": [
+              "ad-blocker",
+              "android",
+              "linkedin",
+              "morphe",
+              "morphe-patches",
+              "patches",
+              "privacy",
+              "splitwise",
+              "truecaller"
+            ]
+          },
+          "first_seen": "2026-11-04T16:37:55.380Z"
+        },
+        {
+          "node_type": "item",
+          "title": "UniPatches",
+          "description": "Zanuaimi/UniPatches",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "UniPatches is a curated collection of universal Morphe patches, combining community-contributed patches, maintained adaptations, enhancements, and original patches.",
+            "homepage": "https://morphe.software/add-source?github=Zanuaimi/UniPatches",
+            "id": 1357033174,
+            "language": "Kotlin",
+            "license": "GPL-3.0",
+            "last_commit": "2026-12-01T00:43:19Z",
+            "open_issues": 5,
+            "owner": "Zanuaimi",
+            "repo": "UniPatches",
+            "stars": 108,
+            "topics": []
+          },
+          "first_seen": "2026-09-05T12:08:29.562Z"
+        },
+        {
+          "node_type": "item",
           "title": "ReVancedExperiments",
           "description": "Aunali321/ReVancedExperiments",
           "children": [],
@@ -2496,37 +2548,6 @@
             "topics": []
           },
           "first_seen": "2026-08-28T20:26:15.028Z"
-        },
-        {
-          "node_type": "item",
-          "title": "loki-patches",
-          "description": "lokesh-sparrow/loki-patches",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Your apps. Your rules. Open-source Morphe patches for Android: less clutter, more privacy, and one Loki Patches menu in every app.",
-            "homepage": null,
-            "id": 1444704401,
-            "language": "Java",
-            "license": "GPL-3.0",
-            "last_commit": "2026-12-01T12:01:01Z",
-            "open_issues": 11,
-            "owner": "lokesh-sparrow",
-            "repo": "loki-patches",
-            "stars": 107,
-            "topics": [
-              "ad-blocker",
-              "android",
-              "linkedin",
-              "morphe",
-              "morphe-patches",
-              "patches",
-              "privacy",
-              "splitwise",
-              "truecaller"
-            ]
-          },
-          "first_seen": "2026-11-04T16:37:55.380Z"
         },
         {
           "node_type": "item",
@@ -2551,27 +2572,6 @@
         },
         {
           "node_type": "item",
-          "title": "UniPatches",
-          "description": "Zanuaimi/UniPatches",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "UniPatches is a curated collection of universal Morphe patches, combining community-contributed patches, maintained adaptations, enhancements, and original patches.",
-            "homepage": "https://morphe.software/add-source?github=Zanuaimi/UniPatches",
-            "id": 1357033174,
-            "language": "Kotlin",
-            "license": "GPL-3.0",
-            "last_commit": "2026-12-01T00:43:19Z",
-            "open_issues": 5,
-            "owner": "Zanuaimi",
-            "repo": "UniPatches",
-            "stars": 106,
-            "topics": []
-          },
-          "first_seen": "2026-09-05T12:08:29.562Z"
-        },
-        {
-          "node_type": "item",
           "title": "Wagg13Patch_Morphe",
           "description": "WaggBR/Wagg13Patch_Morphe",
           "children": [],
@@ -2582,8 +2582,8 @@
             "id": 1379176812,
             "language": "Kotlin",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-02T01:00:05Z",
-            "open_issues": 5,
+            "last_commit": "2026-12-03T03:11:24Z",
+            "open_issues": 1,
             "owner": "WaggBR",
             "repo": "Wagg13Patch_Morphe",
             "stars": 103,
@@ -2624,7 +2624,7 @@
             "id": 803332292,
             "language": "Kotlin",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-01T16:04:28Z",
+            "last_commit": "2026-12-02T14:41:50Z",
             "open_issues": 2,
             "owner": "BholeyKaBhakt",
             "repo": "android-patches-xtra",
@@ -2666,6 +2666,33 @@
         },
         {
           "node_type": "item",
+          "title": "Prathxm-Patches",
+          "description": "PrathxmOp/Prathxm-Patches",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Custom Patches for Chess.com with offline Stockfish 19 NNUE integration, puzzle system, and local analysis tools for learning chess",
+            "homepage": null,
+            "id": 1283720756,
+            "language": "Java",
+            "license": "GPL-3.0",
+            "last_commit": "2026-12-03T08:13:12Z",
+            "open_issues": 2,
+            "owner": "PrathxmOp",
+            "repo": "Prathxm-Patches",
+            "stars": 91,
+            "topics": [
+              "chess",
+              "custom-patches",
+              "morphe-patches",
+              "stockfish",
+              "stockfish-chess"
+            ]
+          },
+          "first_seen": "2026-08-28T20:26:15.028Z"
+        },
+        {
+          "node_type": "item",
           "title": "browzomje-patches",
           "description": "browzomje/browzomje-patches",
           "children": [],
@@ -2677,7 +2704,7 @@
             "language": "Java",
             "license": "GPL-3.0",
             "last_commit": "2026-12-01T23:41:32Z",
-            "open_issues": 0,
+            "open_issues": 2,
             "owner": "browzomje",
             "repo": "browzomje-patches",
             "stars": 90,
@@ -2762,33 +2789,6 @@
         },
         {
           "node_type": "item",
-          "title": "Prathxm-Patches",
-          "description": "PrathxmOp/Prathxm-Patches",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Custom Patches for Chess.com with offline Stockfish 19 NNUE integration, puzzle system, and local analysis tools for learning chess",
-            "homepage": null,
-            "id": 1283720756,
-            "language": "Java",
-            "license": "GPL-3.0",
-            "last_commit": "2026-12-01T18:04:39Z",
-            "open_issues": 1,
-            "owner": "PrathxmOp",
-            "repo": "Prathxm-Patches",
-            "stars": 86,
-            "topics": [
-              "chess",
-              "custom-patches",
-              "morphe-patches",
-              "stockfish",
-              "stockfish-chess"
-            ]
-          },
-          "first_seen": "2026-08-28T20:26:15.028Z"
-        },
-        {
-          "node_type": "item",
           "title": "Lain-Patches",
           "description": "kiraio-moe/Lain-Patches",
           "children": [],
@@ -2834,6 +2834,27 @@
         },
         {
           "node_type": "item",
+          "title": "okish-morphe-patches",
+          "description": "byehi98/okish-morphe-patches",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Just patching apps, that I use, these patches were made with the help of AI but tested on Waydroid and some real devices.",
+            "homepage": null,
+            "id": 1286728102,
+            "language": "Kotlin",
+            "license": "GPL-3.0",
+            "last_commit": "2026-12-03T03:41:55Z",
+            "open_issues": 10,
+            "owner": "byehi98",
+            "repo": "okish-morphe-patches",
+            "stars": 76,
+            "topics": []
+          },
+          "first_seen": "2026-08-28T20:26:15.028Z"
+        },
+        {
+          "node_type": "item",
           "title": "morphe-meta-patches",
           "description": "meridianfresco/morphe-meta-patches",
           "children": [],
@@ -2855,59 +2876,6 @@
         },
         {
           "node_type": "item",
-          "title": "okish-morphe-patches",
-          "description": "byehi98/okish-morphe-patches",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Just patching apps, that I use, these patches were made with the help of AI but tested on Waydroid and some real devices.",
-            "homepage": null,
-            "id": 1286728102,
-            "language": "Kotlin",
-            "license": "GPL-3.0",
-            "last_commit": "2026-12-02T05:11:42Z",
-            "open_issues": 7,
-            "owner": "byehi98",
-            "repo": "okish-morphe-patches",
-            "stars": 73,
-            "topics": []
-          },
-          "first_seen": "2026-08-28T20:26:15.028Z"
-        },
-        {
-          "node_type": "item",
-          "title": "MightyMichs-Patches",
-          "description": "mich111discord/MightyMichs-Patches",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Making patches for play store apps and manyyyyy others :)",
-            "homepage": "https://mich111discord.github.io/MightyMichs-Patches/",
-            "id": 1385803403,
-            "language": "Kotlin",
-            "license": "GPL-3.0",
-            "last_commit": "2026-12-01T15:47:40Z",
-            "open_issues": 15,
-            "owner": "mich111discord",
-            "repo": "MightyMichs-Patches",
-            "stars": 72,
-            "topics": [
-              "android-apk",
-              "android-app",
-              "android-app-bundle",
-              "android-app-modifications",
-              "android-apps",
-              "morphe",
-              "morphe-patches",
-              "revanced",
-              "revanced-alternative",
-              "revanced-patches"
-            ]
-          },
-          "first_seen": "2026-09-26T13:24:39.871Z"
-        },
-        {
-          "node_type": "item",
           "title": "Nai64ExtraPatches",
           "description": "Nai64/Nai64ExtraPatches",
           "children": [],
@@ -2919,10 +2887,10 @@
             "language": "Kotlin",
             "license": "GPL-3.0",
             "last_commit": "2026-11-29T10:36:04Z",
-            "open_issues": 3,
+            "open_issues": 4,
             "owner": "Nai64",
             "repo": "Nai64ExtraPatches",
-            "stars": 69,
+            "stars": 74,
             "topics": [
               "adblocker",
               "ads",
@@ -2949,6 +2917,38 @@
         },
         {
           "node_type": "item",
+          "title": "MightyMichs-Patches",
+          "description": "mich111discord/MightyMichs-Patches",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Making patches for play store apps and manyyyyy others :)",
+            "homepage": "https://mich111discord.github.io/MightyMichs-Patches/",
+            "id": 1385803403,
+            "language": "Kotlin",
+            "license": "GPL-3.0",
+            "last_commit": "2026-12-03T01:52:10Z",
+            "open_issues": 14,
+            "owner": "mich111discord",
+            "repo": "MightyMichs-Patches",
+            "stars": 72,
+            "topics": [
+              "android-apk",
+              "android-app",
+              "android-app-bundle",
+              "android-app-modifications",
+              "android-apps",
+              "morphe",
+              "morphe-patches",
+              "revanced",
+              "revanced-alternative",
+              "revanced-patches"
+            ]
+          },
+          "first_seen": "2026-09-26T13:24:39.871Z"
+        },
+        {
+          "node_type": "item",
           "title": "HushPinterest",
           "description": "SysAdminDoc/HushPinterest",
           "children": [],
@@ -2960,10 +2960,10 @@
             "language": "Java",
             "license": "GPL-3.0",
             "last_commit": "2026-11-30T23:20:55Z",
-            "open_issues": 13,
+            "open_issues": 14,
             "owner": "SysAdminDoc",
             "repo": "HushPinterest",
-            "stars": 68,
+            "stars": 69,
             "topics": [
               "ad-blocker",
               "android",
@@ -3033,7 +3033,7 @@
             "id": 1362917541,
             "language": "Java",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-01T14:59:42Z",
+            "last_commit": "2026-12-03T10:15:00Z",
             "open_issues": 15,
             "owner": "areteruhiro",
             "repo": "Haiagaru-Morphe",
@@ -3041,27 +3041,6 @@
             "topics": []
           },
           "first_seen": "2026-09-12T12:25:06.785Z"
-        },
-        {
-          "node_type": "item",
-          "title": "morphe-patches",
-          "description": "xob0t/morphe-patches",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": null,
-            "homepage": null,
-            "id": 1232849222,
-            "language": "Kotlin",
-            "license": "GPL-3.0",
-            "last_commit": "2026-12-02T01:16:44Z",
-            "open_issues": 7,
-            "owner": "xob0t",
-            "repo": "morphe-patches",
-            "stars": 63,
-            "topics": []
-          },
-          "first_seen": "2026-08-28T20:26:15.028Z"
         },
         {
           "node_type": "item",
@@ -3079,6 +3058,27 @@
             "open_issues": 32,
             "owner": "Entree3k",
             "repo": "Morning-Entree-Patches",
+            "stars": 64,
+            "topics": []
+          },
+          "first_seen": "2026-08-28T20:26:15.028Z"
+        },
+        {
+          "node_type": "item",
+          "title": "morphe-patches",
+          "description": "xob0t/morphe-patches",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": null,
+            "homepage": null,
+            "id": 1232849222,
+            "language": "Kotlin",
+            "license": "GPL-3.0",
+            "last_commit": "2026-12-02T01:16:44Z",
+            "open_issues": 7,
+            "owner": "xob0t",
+            "repo": "morphe-patches",
             "stars": 63,
             "topics": []
           },
@@ -3121,7 +3121,7 @@
             "open_issues": 27,
             "owner": "durgesh0505",
             "repo": "chiggi_morphe_patches",
-            "stars": 61,
+            "stars": 62,
             "topics": []
           },
           "first_seen": "2026-08-28T20:26:15.028Z"
@@ -3229,7 +3229,7 @@
             "id": 1431430068,
             "language": "Java",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-01T19:25:36Z",
+            "last_commit": "2026-12-02T14:14:52Z",
             "open_issues": 11,
             "owner": "smartworldarafath",
             "repo": "Gboard_Pro",
@@ -3260,31 +3260,6 @@
         },
         {
           "node_type": "item",
-          "title": "edge-morphe-patches",
-          "description": "quantavil/edge-morphe-patches",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Custom Morphe patches for Microsoft Edge on Android.",
-            "homepage": null,
-            "id": 1255222901,
-            "language": "Kotlin",
-            "license": "GPL-3.0",
-            "last_commit": "2026-12-01T01:29:34Z",
-            "open_issues": 7,
-            "owner": "quantavil",
-            "repo": "edge-morphe-patches",
-            "stars": 52,
-            "topics": [
-              "android",
-              "browser",
-              "morphe"
-            ]
-          },
-          "first_seen": "2026-08-28T20:26:15.028Z"
-        },
-        {
-          "node_type": "item",
           "title": "Ri-Vanced-Universal-Morphe-Patches",
           "description": "rushiranpise/Ri-Vanced-Universal-Morphe-Patches",
           "children": [],
@@ -3299,8 +3274,33 @@
             "open_issues": 11,
             "owner": "rushiranpise",
             "repo": "Ri-Vanced-Universal-Morphe-Patches",
-            "stars": 52,
+            "stars": 54,
             "topics": []
+          },
+          "first_seen": "2026-08-28T20:26:15.028Z"
+        },
+        {
+          "node_type": "item",
+          "title": "edge-morphe-patches",
+          "description": "quantavil/edge-morphe-patches",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Custom Morphe patches for Microsoft Edge on Android.",
+            "homepage": null,
+            "id": 1255222901,
+            "language": "Kotlin",
+            "license": "GPL-3.0",
+            "last_commit": "2026-12-01T01:29:34Z",
+            "open_issues": 7,
+            "owner": "quantavil",
+            "repo": "edge-morphe-patches",
+            "stars": 53,
+            "topics": [
+              "android",
+              "browser",
+              "morphe"
+            ]
           },
           "first_seen": "2026-08-28T20:26:15.028Z"
         },
@@ -3316,11 +3316,11 @@
             "id": 1419048180,
             "language": "Java",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-01T21:37:45Z",
-            "open_issues": 25,
+            "last_commit": "2026-12-02T18:58:08Z",
+            "open_issues": 26,
             "owner": "jordanwoodson",
             "repo": "lurk-morphe-patches",
-            "stars": 51,
+            "stars": 52,
             "topics": [
               "7tv",
               "ad-blocker",
@@ -3366,6 +3366,34 @@
             "topics": []
           },
           "first_seen": "2026-10-31T14:50:57.182Z"
+        },
+        {
+          "node_type": "item",
+          "title": "SBrowserX",
+          "description": "vortexnode/SBrowserX",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Supercharged Samsung Internet (Morphe patches) — Chrome Web Store extensions on any Android 11+, AMOLED Black & glass UI, native Bitwarden autofill, Gemini AI summaries, Google Translate, zero telemetry.",
+            "homepage": "https://morphe.software/add-source?github=vortexnode/SBrowserX",
+            "id": 1470968229,
+            "language": "Java",
+            "license": "GPL-3.0",
+            "last_commit": "2026-12-02T15:17:44Z",
+            "open_issues": 12,
+            "owner": "vortexnode",
+            "repo": "SBrowserX",
+            "stars": 47,
+            "topics": [
+              "amoled",
+              "android",
+              "chrome-extensions",
+              "morphe",
+              "morphe-patches",
+              "samsung-internet"
+            ]
+          },
+          "first_seen": "2026-11-26T18:40:18.503Z"
         },
         {
           "node_type": "item",
@@ -3423,34 +3451,6 @@
         },
         {
           "node_type": "item",
-          "title": "SBrowserX",
-          "description": "vortexnode/SBrowserX",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Supercharged Samsung Internet (Morphe patches) — Chrome Web Store extensions on any Android 11+, AMOLED Black & glass UI, native Bitwarden autofill, Gemini AI summaries, Google Translate, zero telemetry.",
-            "homepage": "https://morphe.software/add-source?github=vortexnode/SBrowserX",
-            "id": 1470968229,
-            "language": "Java",
-            "license": "GPL-3.0",
-            "last_commit": "2026-12-02T00:27:30Z",
-            "open_issues": 6,
-            "owner": "vortexnode",
-            "repo": "SBrowserX",
-            "stars": 45,
-            "topics": [
-              "amoled",
-              "android",
-              "chrome-extensions",
-              "morphe",
-              "morphe-patches",
-              "samsung-internet"
-            ]
-          },
-          "first_seen": "2026-11-26T18:40:18.503Z"
-        },
-        {
-          "node_type": "item",
           "title": "revanced-patches-grindr",
           "description": "Slenderman00/revanced-patches-grindr",
           "children": [],
@@ -3469,6 +3469,54 @@
             "topics": []
           },
           "first_seen": "2026-08-28T20:26:15.028Z"
+        },
+        {
+          "node_type": "item",
+          "title": "fluffy-patches",
+          "description": "rabilrbl/fluffy-patches",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "A Morphe Patches repository with patches for some Android apps.",
+            "homepage": null,
+            "id": 1196406151,
+            "language": "Kotlin",
+            "license": "GPL-3.0",
+            "last_commit": "2026-12-01T11:54:26Z",
+            "open_issues": 5,
+            "owner": "rabilrbl",
+            "repo": "fluffy-patches",
+            "stars": 44,
+            "topics": [
+              "alarmy",
+              "morphe",
+              "morphe-patches",
+              "patches",
+              "revanced"
+            ]
+          },
+          "first_seen": "2026-08-28T20:26:15.028Z"
+        },
+        {
+          "node_type": "item",
+          "title": "revanced-patches",
+          "description": "lavinhoque33/revanced-patches",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "lavinhoque33's ReVanced Extended patches for YouTube and YouTube Music: a fork of anddea's with newer app versions and extra patches",
+            "homepage": "https://github.com/lavinhoque33/revanced-extended-builds",
+            "id": 1405119594,
+            "language": "Java",
+            "license": "GPL-3.0",
+            "last_commit": "2026-12-03T09:29:38Z",
+            "open_issues": 11,
+            "owner": "lavinhoque33",
+            "repo": "revanced-patches",
+            "stars": 44,
+            "topics": []
+          },
+          "first_seen": "2026-11-05T16:57:44.860Z"
         },
         {
           "node_type": "item",
@@ -3515,7 +3563,7 @@
             "language": "Kotlin",
             "license": "GPL-3.0",
             "last_commit": "2026-12-01T10:02:35Z",
-            "open_issues": 7,
+            "open_issues": 8,
             "owner": "kondratjev",
             "repo": "morphe-patches",
             "stars": 42,
@@ -3557,54 +3605,6 @@
         },
         {
           "node_type": "item",
-          "title": "revanced-patches",
-          "description": "lavinhoque33/revanced-patches",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "lavinhoque33's ReVanced Extended patches for YouTube and YouTube Music: a fork of anddea's with newer app versions and extra patches",
-            "homepage": "https://github.com/lavinhoque33/revanced-extended-builds",
-            "id": 1405119594,
-            "language": "Java",
-            "license": "GPL-3.0",
-            "last_commit": "2026-12-02T05:23:34Z",
-            "open_issues": 8,
-            "owner": "lavinhoque33",
-            "repo": "revanced-patches",
-            "stars": 42,
-            "topics": []
-          },
-          "first_seen": "2026-11-05T16:57:44.860Z"
-        },
-        {
-          "node_type": "item",
-          "title": "fluffy-patches",
-          "description": "rabilrbl/fluffy-patches",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "A Morphe Patches repository with patches for some Android apps.",
-            "homepage": null,
-            "id": 1196406151,
-            "language": "Kotlin",
-            "license": "GPL-3.0",
-            "last_commit": "2026-12-01T11:54:26Z",
-            "open_issues": 5,
-            "owner": "rabilrbl",
-            "repo": "fluffy-patches",
-            "stars": 41,
-            "topics": [
-              "alarmy",
-              "morphe",
-              "morphe-patches",
-              "patches",
-              "revanced"
-            ]
-          },
-          "first_seen": "2026-08-28T20:26:15.028Z"
-        },
-        {
-          "node_type": "item",
           "title": "revanced-rif-patches",
           "description": "MojiRS/revanced-rif-patches",
           "children": [],
@@ -3615,7 +3615,7 @@
             "id": 1265680041,
             "language": "Java",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-28T16:50:45Z",
+            "last_commit": "2026-12-03T01:54:09Z",
             "open_issues": 0,
             "owner": "MojiRS",
             "repo": "revanced-rif-patches",
@@ -3636,8 +3636,8 @@
             "id": 1394793467,
             "language": "Smali",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-01T05:36:31Z",
-            "open_issues": 4,
+            "last_commit": "2026-12-03T10:35:22Z",
+            "open_issues": 3,
             "owner": "chikuwadon",
             "repo": "nicoid-re-patches",
             "stars": 39,
@@ -3728,6 +3728,90 @@
         },
         {
           "node_type": "item",
+          "title": "GinArena-patch",
+          "description": "ginDoki19/GinArena-patch",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Clean, ad-free Morphe patches for popular Android apps.",
+            "homepage": "https://morphe.software/add-source?github=ginDoki19/GinArena-patch",
+            "id": 1432133063,
+            "language": "Kotlin",
+            "license": "GPL-3.0",
+            "last_commit": "2026-12-03T05:26:50Z",
+            "open_issues": 7,
+            "owner": "ginDoki19",
+            "repo": "GinArena-patch",
+            "stars": 34,
+            "topics": [
+              "1dm",
+              "adguard",
+              "adguard-mini",
+              "android",
+              "apk-decompiler",
+              "cricfy",
+              "cricfy-tv",
+              "cricz",
+              "cricz-tv",
+              "daylio",
+              "decompiler",
+              "morphe",
+              "morphe-patches",
+              "mx-player",
+              "playfy-tv",
+              "playz-tv",
+              "sktech",
+              "sktech-tv",
+              "wps",
+              "wps-office"
+            ]
+          },
+          "first_seen": "2026-10-25T13:23:49.849Z"
+        },
+        {
+          "node_type": "item",
+          "title": "GinArena-patch",
+          "description": "ginDoki19/GinArena-patch",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Clean, ad-free Morphe patches for popular Android apps.",
+            "homepage": "https://morphe.software/add-source?github=ginDoki19/GinArena-patch",
+            "id": 1432133063,
+            "language": "Kotlin",
+            "license": "GPL-3.0",
+            "last_commit": "2026-12-03T05:26:50Z",
+            "open_issues": 7,
+            "owner": "ginDoki19",
+            "repo": "GinArena-patch",
+            "stars": 34,
+            "topics": [
+              "1dm",
+              "adguard",
+              "adguard-mini",
+              "android",
+              "apk-decompiler",
+              "cricfy",
+              "cricfy-tv",
+              "cricz",
+              "cricz-tv",
+              "daylio",
+              "decompiler",
+              "morphe",
+              "morphe-patches",
+              "mx-player",
+              "playfy-tv",
+              "playz-tv",
+              "sktech",
+              "sktech-tv",
+              "wps",
+              "wps-office"
+            ]
+          },
+          "first_seen": "2026-10-25T13:23:49.849Z"
+        },
+        {
+          "node_type": "item",
           "title": "HK-Morphe-Patches",
           "description": "humzakh/HK-Morphe-Patches",
           "children": [],
@@ -3789,8 +3873,8 @@
             "id": 1450292110,
             "language": "Java",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-02T05:07:49Z",
-            "open_issues": 6,
+            "last_commit": "2026-12-03T05:15:13Z",
+            "open_issues": 7,
             "owner": "bin0culars",
             "repo": "bin0culars-patches",
             "stars": 33,
@@ -3841,7 +3925,7 @@
             "language": "Java",
             "license": "GPL-3.0",
             "last_commit": "2026-12-01T02:11:05Z",
-            "open_issues": 4,
+            "open_issues": 5,
             "owner": "mvaishak",
             "repo": "letterboxd-morphe-patches",
             "stars": 32,
@@ -3860,87 +3944,24 @@
         },
         {
           "node_type": "item",
-          "title": "GinArena-patch",
-          "description": "ginDoki19/GinArena-patch",
+          "title": "mobile-morphe-patches",
+          "description": "semicoloncolonel/mobile-morphe-patches",
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "Clean, ad-free Morphe patches for popular Android apps.",
-            "homepage": "https://morphe.software/add-source?github=ginDoki19/GinArena-patch",
-            "id": 1432133063,
+            "description": "Morphe patches for mobile phone apps: skip ads, block tracking, and more.",
+            "homepage": "https://morphe.software/add-source?github=semicoloncolonel/mobile-morphe-patches",
+            "id": 1440606642,
             "language": "Kotlin",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-01T13:28:30Z",
-            "open_issues": 7,
-            "owner": "ginDoki19",
-            "repo": "GinArena-patch",
+            "last_commit": "2026-12-03T09:04:50Z",
+            "open_issues": 15,
+            "owner": "semicoloncolonel",
+            "repo": "mobile-morphe-patches",
             "stars": 32,
-            "topics": [
-              "1dm",
-              "adguard",
-              "adguard-mini",
-              "android",
-              "apk-decompiler",
-              "cricfy",
-              "cricfy-tv",
-              "cricz",
-              "cricz-tv",
-              "daylio",
-              "decompiler",
-              "morphe",
-              "morphe-patches",
-              "mx-player",
-              "playfy-tv",
-              "playz-tv",
-              "sktech",
-              "sktech-tv",
-              "wps",
-              "wps-office"
-            ]
+            "topics": []
           },
-          "first_seen": "2026-10-25T13:23:49.849Z"
-        },
-        {
-          "node_type": "item",
-          "title": "GinArena-patch",
-          "description": "ginDoki19/GinArena-patch",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Clean, ad-free Morphe patches for popular Android apps.",
-            "homepage": "https://morphe.software/add-source?github=ginDoki19/GinArena-patch",
-            "id": 1432133063,
-            "language": "Kotlin",
-            "license": "GPL-3.0",
-            "last_commit": "2026-12-01T13:28:30Z",
-            "open_issues": 7,
-            "owner": "ginDoki19",
-            "repo": "GinArena-patch",
-            "stars": 32,
-            "topics": [
-              "1dm",
-              "adguard",
-              "adguard-mini",
-              "android",
-              "apk-decompiler",
-              "cricfy",
-              "cricfy-tv",
-              "cricz",
-              "cricz-tv",
-              "daylio",
-              "decompiler",
-              "morphe",
-              "morphe-patches",
-              "mx-player",
-              "playfy-tv",
-              "playz-tv",
-              "sktech",
-              "sktech-tv",
-              "wps",
-              "wps-office"
-            ]
-          },
-          "first_seen": "2026-10-25T13:23:49.849Z"
+          "first_seen": "2026-11-01T15:29:42.563Z"
         },
         {
           "node_type": "item",
@@ -3999,12 +4020,12 @@
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "Prerelease Morphe patches for the official NuvioTV Android application",
-            "homepage": null,
+            "description": "Legacy Morphe Manager feed for NuvioTV. Development and releases are in liongalahad/morphe-patches.",
+            "homepage": "https://github.com/liongalahad/morphe-patches",
             "id": 1322666107,
             "language": "Java",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-02T00:45:12Z",
+            "last_commit": "2026-12-02T23:36:54Z",
             "open_issues": 3,
             "owner": "liongalahad",
             "repo": "liongalahad-nuviotv-morphe-patches",
@@ -4020,12 +4041,12 @@
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "Prerelease Morphe patches for the official NuvioTV Android application",
-            "homepage": null,
+            "description": "Legacy Morphe Manager feed for NuvioTV. Development and releases are in liongalahad/morphe-patches.",
+            "homepage": "https://github.com/liongalahad/morphe-patches",
             "id": 1322666107,
             "language": "Java",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-02T00:45:12Z",
+            "last_commit": "2026-12-02T23:36:54Z",
             "open_issues": 3,
             "owner": "liongalahad",
             "repo": "liongalahad-nuviotv-morphe-patches",
@@ -4078,7 +4099,7 @@
             "language": "Kotlin",
             "license": "AGPL-3.0",
             "last_commit": "2026-11-27T19:16:57Z",
-            "open_issues": 8,
+            "open_issues": 0,
             "owner": "madkarmaa",
             "repo": "reseam-patches",
             "stars": 31,
@@ -4102,8 +4123,8 @@
             "id": 1348006273,
             "language": "Java",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-01T04:25:04Z",
-            "open_issues": 8,
+            "last_commit": "2026-12-03T01:23:06Z",
+            "open_issues": 9,
             "owner": "RashKash103",
             "repo": "sync-up",
             "stars": 31,
@@ -4118,6 +4139,27 @@
         },
         {
           "node_type": "item",
+          "title": "google-maps-automotive-patches",
+          "description": "fangkampanat/google-maps-automotive-patches",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Google Maps Automotive for MicroG-RE on BYD head units",
+            "homepage": null,
+            "id": 1437446685,
+            "language": "Java",
+            "license": "GPL-3.0",
+            "last_commit": "2026-11-29T09:29:56Z",
+            "open_issues": 4,
+            "owner": "fangkampanat",
+            "repo": "google-maps-automotive-patches",
+            "stars": 31,
+            "topics": []
+          },
+          "first_seen": "2026-11-01T15:29:42.563Z"
+        },
+        {
+          "node_type": "item",
           "title": "morphe-patches",
           "description": "franticg33k/morphe-patches",
           "children": [],
@@ -4129,7 +4171,7 @@
             "language": "Kotlin",
             "license": "GPL-3.0",
             "last_commit": "2026-12-01T15:50:25Z",
-            "open_issues": 2,
+            "open_issues": 1,
             "owner": "franticg33k",
             "repo": "morphe-patches",
             "stars": 30,
@@ -4163,27 +4205,6 @@
             ]
           },
           "first_seen": "2026-10-05T17:27:37.358Z"
-        },
-        {
-          "node_type": "item",
-          "title": "google-maps-automotive-patches",
-          "description": "fangkampanat/google-maps-automotive-patches",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Google Maps Automotive for MicroG-RE on BYD head units",
-            "homepage": null,
-            "id": 1437446685,
-            "language": "Java",
-            "license": "GPL-3.0",
-            "last_commit": "2026-11-29T09:29:56Z",
-            "open_issues": 4,
-            "owner": "fangkampanat",
-            "repo": "google-maps-automotive-patches",
-            "stars": 30,
-            "topics": []
-          },
-          "first_seen": "2026-11-01T15:29:42.563Z"
         },
         {
           "node_type": "item",
@@ -4226,27 +4247,6 @@
             "topics": []
           },
           "first_seen": "2026-08-28T20:26:15.028Z"
-        },
-        {
-          "node_type": "item",
-          "title": "mobile-morphe-patches",
-          "description": "semicoloncolonel/mobile-morphe-patches",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Morphe patches for mobile phone apps: skip ads, block tracking, and more.",
-            "homepage": "https://morphe.software/add-source?github=semicoloncolonel/mobile-morphe-patches",
-            "id": 1440606642,
-            "language": "Kotlin",
-            "license": "GPL-3.0",
-            "last_commit": "2026-12-02T04:15:13Z",
-            "open_issues": 11,
-            "owner": "semicoloncolonel",
-            "repo": "mobile-morphe-patches",
-            "stars": 29,
-            "topics": []
-          },
-          "first_seen": "2026-11-01T15:29:42.563Z"
         },
         {
           "node_type": "item",
@@ -4303,7 +4303,7 @@
             "language": "Java",
             "license": "GPL-3.0",
             "last_commit": "2026-12-01T22:56:31Z",
-            "open_issues": 22,
+            "open_issues": 25,
             "owner": "ZoomSass",
             "repo": "Mighty-Morphing",
             "stars": 28,
@@ -4350,7 +4350,7 @@
             "language": "Kotlin",
             "license": "GPL-3.0",
             "last_commit": "2026-11-21T11:03:15Z",
-            "open_issues": 12,
+            "open_issues": 13,
             "owner": "zeldrisho",
             "repo": "morphe-patches",
             "stars": 26,
@@ -4405,7 +4405,7 @@
             "id": 1464345556,
             "language": "Java",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-30T21:38:44Z",
+            "last_commit": "2026-12-03T10:05:06Z",
             "open_issues": 0,
             "owner": "vortexnode",
             "repo": "GboardSamsung",
@@ -4520,13 +4520,39 @@
             "language": "Kotlin",
             "license": null,
             "last_commit": "2026-12-01T13:57:58Z",
-            "open_issues": 5,
+            "open_issues": 6,
             "owner": "ryuya0124",
             "repo": "gemini-microg-patches",
             "stars": 24,
             "topics": []
           },
           "first_seen": "2026-09-07T14:29:16.869Z"
+        },
+        {
+          "node_type": "item",
+          "title": "arsound",
+          "description": "Allvoid/arsound",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Arsound — a SoundCloud mod for Android: no ads, offline tracks, your own music, YouTube Music search, themes. / Мод SoundCloud: без рекламы, офлайн-треки, своя музыка, поиск в YouTube Music, темы",
+            "homepage": null,
+            "id": 1370662919,
+            "language": "Java",
+            "license": "GPL-3.0",
+            "last_commit": "2026-11-29T09:55:04Z",
+            "open_issues": 1,
+            "owner": "Allvoid",
+            "repo": "arsound",
+            "stars": 24,
+            "topics": [
+              "android",
+              "revanced",
+              "revanced-patches",
+              "soundcloud"
+            ]
+          },
+          "first_seen": "2026-09-23T13:53:17.690Z"
         },
         {
           "node_type": "item",
@@ -4540,8 +4566,8 @@
             "id": 1409241373,
             "language": "Kotlin",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-01T21:37:35Z",
-            "open_issues": 5,
+            "last_commit": "2026-12-02T21:45:44Z",
+            "open_issues": 6,
             "owner": "RikoDEV",
             "repo": "morphed-pl",
             "stars": 24,
@@ -4652,29 +4678,73 @@
         },
         {
           "node_type": "item",
-          "title": "arsound",
-          "description": "Allvoid/arsound",
+          "title": "southstar21-patches",
+          "description": "southstar21dev/southstar21-patches",
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "Arsound — a SoundCloud mod for Android: no ads, offline tracks, your own music, YouTube Music search, themes. / Мод SoundCloud: без рекламы, офлайн-треки, своя музыка, поиск в YouTube Music, темы",
+            "description": "Morphe patches by southstar21",
             "homepage": null,
-            "id": 1370662919,
+            "id": 1439052772,
             "language": "Java",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-29T09:55:04Z",
-            "open_issues": 1,
-            "owner": "Allvoid",
-            "repo": "arsound",
+            "last_commit": "2026-12-02T15:49:57Z",
+            "open_issues": 8,
+            "owner": "southstar21dev",
+            "repo": "southstar21-patches",
+            "stars": 23,
+            "topics": []
+          },
+          "first_seen": "2026-10-31T14:50:57.182Z"
+        },
+        {
+          "node_type": "item",
+          "title": "Bettercord-Patches",
+          "description": "Kevz-ozz/Bettercord-Patches",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "160 offline-first Morphe patches for Discord 355.10 on Android — QoL, Achievements, Presets, Rich Presence, AMOLED & privacy guards.  ",
+            "homepage": null,
+            "id": 1475013572,
+            "language": "Kotlin",
+            "license": "GPL-3.0",
+            "last_commit": "2026-12-03T05:34:51Z",
+            "open_issues": 2,
+            "owner": "Kevz-ozz",
+            "repo": "Bettercord-Patches",
             "stars": 23,
             "topics": [
               "android",
-              "revanced",
-              "revanced-patches",
-              "soundcloud"
+              "discord",
+              "discord-android",
+              "morphe",
+              "morphe-patches",
+              "privacy"
             ]
           },
-          "first_seen": "2026-09-23T13:53:17.690Z"
+          "first_seen": "2026-11-29T17:12:54.929Z"
+        },
+        {
+          "node_type": "item",
+          "title": "fakh-patches",
+          "description": "amfakh/fakh-patches",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Patch of things I daily use.",
+            "homepage": null,
+            "id": 1434234032,
+            "language": "Kotlin",
+            "license": "GPL-3.0",
+            "last_commit": "2026-12-03T06:49:13Z",
+            "open_issues": 3,
+            "owner": "amfakh",
+            "repo": "fakh-patches",
+            "stars": 22,
+            "topics": []
+          },
+          "first_seen": "2026-10-27T14:57:18.586Z"
         },
         {
           "node_type": "item",
@@ -4783,24 +4853,24 @@
         },
         {
           "node_type": "item",
-          "title": "southstar21-patches",
-          "description": "southstar21dev/southstar21-patches",
+          "title": "deezer-morphe-patches",
+          "description": "AudioPatchLab/deezer-morphe-patches",
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "Morphe patches by southstar21",
+            "description": "Morphe patches for Deezer Android",
             "homepage": null,
-            "id": 1439052772,
-            "language": "Java",
-            "license": "GPL-3.0",
-            "last_commit": "2026-12-01T17:45:18Z",
-            "open_issues": 10,
-            "owner": "southstar21dev",
-            "repo": "southstar21-patches",
+            "id": 1462600755,
+            "language": "Kotlin",
+            "license": null,
+            "last_commit": "2026-11-25T19:09:31Z",
+            "open_issues": 3,
+            "owner": "AudioPatchLab",
+            "repo": "deezer-morphe-patches",
             "stars": 21,
             "topics": []
           },
-          "first_seen": "2026-10-31T14:50:57.182Z"
+          "first_seen": "2026-11-20T17:21:49.968Z"
         },
         {
           "node_type": "item",
@@ -4846,73 +4916,61 @@
         },
         {
           "node_type": "item",
-          "title": "fakh-patches",
-          "description": "amfakh/fakh-patches",
+          "title": "morphe-patches",
+          "description": "rahul9999xda/morphe-patches",
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "Patch of things I daily use.",
+            "description": null,
             "homepage": null,
-            "id": 1434234032,
+            "id": 1409693460,
             "language": "Kotlin",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-02T03:31:03Z",
-            "open_issues": 2,
-            "owner": "amfakh",
-            "repo": "fakh-patches",
-            "stars": 20,
-            "topics": []
-          },
-          "first_seen": "2026-10-27T14:57:18.586Z"
-        },
-        {
-          "node_type": "item",
-          "title": "deezer-morphe-patches",
-          "description": "AudioPatchLab/deezer-morphe-patches",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Morphe patches for Deezer Android",
-            "homepage": null,
-            "id": 1462600755,
-            "language": "Kotlin",
-            "license": null,
-            "last_commit": "2026-11-25T19:09:31Z",
-            "open_issues": 2,
-            "owner": "AudioPatchLab",
-            "repo": "deezer-morphe-patches",
-            "stars": 20,
-            "topics": []
-          },
-          "first_seen": "2026-11-20T17:21:49.968Z"
-        },
-        {
-          "node_type": "item",
-          "title": "Bettercord-Patches",
-          "description": "Kevz-ozz/Bettercord-Patches",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "160 offline-first Morphe patches for Discord 355.10 on Android — QoL, Achievements, Presets, Rich Presence, AMOLED & privacy guards.  ",
-            "homepage": null,
-            "id": 1475013572,
-            "language": "Kotlin",
-            "license": "GPL-3.0",
-            "last_commit": "2026-12-02T06:06:43Z",
-            "open_issues": 1,
-            "owner": "Kevz-ozz",
-            "repo": "Bettercord-Patches",
+            "last_commit": "2026-12-02T10:18:18Z",
+            "open_issues": 0,
+            "owner": "rahul9999xda",
+            "repo": "morphe-patches",
             "stars": 20,
             "topics": [
               "android",
-              "discord",
-              "discord-android",
+              "apk",
+              "java",
+              "kotlin",
+              "kotlin-android",
+              "messenger",
+              "mod",
               "morphe",
               "morphe-patches",
-              "privacy"
+              "patches",
+              "plus",
+              "script",
+              "telegram",
+              "telegram-fix",
+              "telegramfix"
             ]
           },
-          "first_seen": "2026-11-29T17:12:54.929Z"
+          "first_seen": "2026-10-11T15:08:26.160Z"
+        },
+        {
+          "node_type": "item",
+          "title": "gboard-rambler-enhancements",
+          "description": "abotmaker/gboard-rambler-enhancements",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Standalone Morphe patches for Gboard Rambler: Hex waveforms, Spacebar trigger, Smart Search Bars, Per-App Instructions, Snippets & Productivity Tools (works alongside GboardWu).",
+            "homepage": null,
+            "id": 1468828013,
+            "language": "Java",
+            "license": "GPL-3.0",
+            "last_commit": "2026-11-28T08:31:55Z",
+            "open_issues": 1,
+            "owner": "abotmaker",
+            "repo": "gboard-rambler-enhancements",
+            "stars": 20,
+            "topics": []
+          },
+          "first_seen": "2026-11-25T18:51:44.653Z"
         },
         {
           "node_type": "item",
@@ -5010,7 +5068,7 @@
             "id": 1406215922,
             "language": "Java",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-01T20:30:53Z",
+            "last_commit": "2026-12-03T01:41:36Z",
             "open_issues": 8,
             "owner": "heyymichii",
             "repo": "michii-patches",
@@ -5018,43 +5076,6 @@
             "topics": []
           },
           "first_seen": "2026-10-07T15:49:30.786Z"
-        },
-        {
-          "node_type": "item",
-          "title": "morphe-patches",
-          "description": "rahul9999xda/morphe-patches",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": null,
-            "homepage": null,
-            "id": 1409693460,
-            "language": "Kotlin",
-            "license": "GPL-3.0",
-            "last_commit": "2026-12-02T05:59:02Z",
-            "open_issues": 0,
-            "owner": "rahul9999xda",
-            "repo": "morphe-patches",
-            "stars": 19,
-            "topics": [
-              "android",
-              "apk",
-              "java",
-              "kotlin",
-              "kotlin-android",
-              "messenger",
-              "mod",
-              "morphe",
-              "morphe-patches",
-              "patches",
-              "plus",
-              "script",
-              "telegram",
-              "telegram-fix",
-              "telegramfix"
-            ]
-          },
-          "first_seen": "2026-10-11T15:08:26.160Z"
         },
         {
           "node_type": "item",
@@ -5111,7 +5132,7 @@
             "language": "Java",
             "license": "GPL-3.0",
             "last_commit": "2026-12-01T21:26:18Z",
-            "open_issues": 2,
+            "open_issues": 4,
             "owner": "d0nj",
             "repo": "morphe-patches",
             "stars": 18,
@@ -5147,13 +5168,13 @@
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "Multi-account and side-by-side installation patches for Stremio Android TV",
-            "homepage": null,
+            "description": "Legacy Morphe Manager feed for Stremio Android TV. Development and releases are in liongalahad/morphe-patches.",
+            "homepage": "https://github.com/liongalahad/morphe-patches",
             "id": 1344509490,
             "language": "Java",
             "license": "GPL-3.0",
-            "last_commit": "2026-09-08T21:50:09Z",
-            "open_issues": 1,
+            "last_commit": "2026-12-02T23:35:59Z",
+            "open_issues": 0,
             "owner": "liongalahad",
             "repo": "liongalahad-stremio-morphe-patches",
             "stars": 18,
@@ -5168,24 +5189,31 @@
         },
         {
           "node_type": "item",
-          "title": "immersive-keyboard-patches",
-          "description": "JacksonJones2003/immersive-keyboard-patches",
+          "title": "dual-vot-patches",
+          "description": "sashade8-ship-it/dual-vot-patches",
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "Immersive Keyboard: a patch for use with Morphe that lets Gboard draw under the camera cutout in landscape",
-            "homepage": null,
-            "id": 1410856238,
+            "description": "Unofficial Dual VoT patches: Google/other and Yandex voice-over translation in one Morphe Manager source",
+            "homepage": "https://morphe.software/add-source?github=sashade8-ship-it/dual-vot-patches",
+            "id": 1309958250,
             "language": "Java",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-01T19:10:35Z",
-            "open_issues": 8,
-            "owner": "JacksonJones2003",
-            "repo": "immersive-keyboard-patches",
+            "last_commit": "2026-12-01T23:33:56Z",
+            "open_issues": 9,
+            "owner": "sashade8-ship-it",
+            "repo": "dual-vot-patches",
             "stars": 18,
-            "topics": []
+            "topics": [
+              "android",
+              "morphe",
+              "patches",
+              "voice-over-translation",
+              "yandex",
+              "youtube"
+            ]
           },
-          "first_seen": "2026-10-11T15:08:26.160Z"
+          "first_seen": "2026-09-02T12:59:57.982Z"
         },
         {
           "node_type": "item",
@@ -5210,34 +5238,6 @@
         },
         {
           "node_type": "item",
-          "title": "dual-vot-patches",
-          "description": "sashade8-ship-it/dual-vot-patches",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Unofficial Dual VoT patches: Google/other and Yandex voice-over translation in one Morphe Manager source",
-            "homepage": "https://morphe.software/add-source?github=sashade8-ship-it/dual-vot-patches",
-            "id": 1309958250,
-            "language": "Java",
-            "license": "GPL-3.0",
-            "last_commit": "2026-12-01T23:33:56Z",
-            "open_issues": 8,
-            "owner": "sashade8-ship-it",
-            "repo": "dual-vot-patches",
-            "stars": 17,
-            "topics": [
-              "android",
-              "morphe",
-              "patches",
-              "voice-over-translation",
-              "yandex",
-              "youtube"
-            ]
-          },
-          "first_seen": "2026-09-02T12:59:57.982Z"
-        },
-        {
-          "node_type": "item",
           "title": "VKlean",
           "description": "Solvo37/VKlean",
           "children": [],
@@ -5259,6 +5259,27 @@
         },
         {
           "node_type": "item",
+          "title": "immersive-keyboard-patches",
+          "description": "JacksonJones2003/immersive-keyboard-patches",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Immersive Keyboard: a patch for use with Morphe that lets Gboard draw under the camera cutout in landscape",
+            "homepage": null,
+            "id": 1410856238,
+            "language": "Java",
+            "license": "GPL-3.0",
+            "last_commit": "2026-12-01T19:10:35Z",
+            "open_issues": 8,
+            "owner": "JacksonJones2003",
+            "repo": "immersive-keyboard-patches",
+            "stars": 17,
+            "topics": []
+          },
+          "first_seen": "2026-10-11T15:08:26.160Z"
+        },
+        {
+          "node_type": "item",
           "title": "waze-patches",
           "description": "Forsigh/waze-patches",
           "children": [],
@@ -5270,7 +5291,7 @@
             "language": "Kotlin",
             "license": "GPL-3.0",
             "last_commit": "2026-12-01T21:15:07Z",
-            "open_issues": 4,
+            "open_issues": 6,
             "owner": "Forsigh",
             "repo": "waze-patches",
             "stars": 17,
@@ -5350,6 +5371,31 @@
         },
         {
           "node_type": "item",
+          "title": "aidans-patches",
+          "description": "ihatenodejs/aidans-patches",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "My Morphe patches and APK decompilation suite",
+            "homepage": "https://patch.p0ntus.com",
+            "id": 1377925353,
+            "language": "Rust",
+            "license": "NOASSERTION",
+            "last_commit": "2026-11-27T07:50:03Z",
+            "open_issues": 1,
+            "owner": "ihatenodejs",
+            "repo": "aidans-patches",
+            "stars": 16,
+            "topics": [
+              "android",
+              "morphe",
+              "morphe-patches"
+            ]
+          },
+          "first_seen": "2026-09-23T13:53:17.690Z"
+        },
+        {
+          "node_type": "item",
           "title": "morphe-patches",
           "description": "kolaron/morphe-patches",
           "children": [],
@@ -5392,37 +5438,12 @@
         },
         {
           "node_type": "item",
-          "title": "aidans-patches",
-          "description": "ihatenodejs/aidans-patches",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "My Morphe patches and APK decompilation suite",
-            "homepage": "https://patch.p0ntus.com",
-            "id": 1377925353,
-            "language": "Rust",
-            "license": "NOASSERTION",
-            "last_commit": "2026-11-27T07:50:03Z",
-            "open_issues": 1,
-            "owner": "ihatenodejs",
-            "repo": "aidans-patches",
-            "stars": 15,
-            "topics": [
-              "android",
-              "morphe",
-              "morphe-patches"
-            ]
-          },
-          "first_seen": "2026-09-23T13:53:17.690Z"
-        },
-        {
-          "node_type": "item",
           "title": "Retro-Bowl-College",
           "description": "mwbra130/Retro-Bowl-College",
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": null,
+            "description": "Morphe Patches for requested apps, and also some of my favorites",
             "homepage": null,
             "id": 1461800526,
             "language": "Kotlin",
@@ -5435,27 +5456,6 @@
             "topics": []
           },
           "first_seen": "2026-11-18T17:37:54.831Z"
-        },
-        {
-          "node_type": "item",
-          "title": "gboard-rambler-enhancements",
-          "description": "abotmaker/gboard-rambler-enhancements",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Standalone Morphe patches for Gboard Rambler: Hex waveforms, Spacebar trigger, Smart Search Bars, Per-App Instructions, Snippets & Productivity Tools (works alongside GboardWu).",
-            "homepage": null,
-            "id": 1468828013,
-            "language": "Java",
-            "license": "GPL-3.0",
-            "last_commit": "2026-11-28T08:31:55Z",
-            "open_issues": 1,
-            "owner": "abotmaker",
-            "repo": "gboard-rambler-enhancements",
-            "stars": 15,
-            "topics": []
-          },
-          "first_seen": "2026-11-25T18:51:44.653Z"
         },
         {
           "node_type": "item",
@@ -5596,7 +5596,7 @@
             "language": "Kotlin",
             "license": "GPL-3.0",
             "last_commit": "2026-12-01T16:55:57Z",
-            "open_issues": 1,
+            "open_issues": 2,
             "owner": "callMeBeyonder",
             "repo": "morphe-patches",
             "stars": 14,
@@ -5677,6 +5677,32 @@
         },
         {
           "node_type": "item",
+          "title": "ggyasin-morphe-patches",
+          "description": "ggYasin/ggyasin-morphe-patches",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Morphe patches maintained by ggYasin",
+            "homepage": "https://github.com/ggYasin/ggyasin-morphe-patches",
+            "id": 1328536238,
+            "language": "Kotlin",
+            "license": "GPL-3.0",
+            "last_commit": "2026-12-01T18:41:40Z",
+            "open_issues": 13,
+            "owner": "ggYasin",
+            "repo": "ggyasin-morphe-patches",
+            "stars": 13,
+            "topics": [
+              "android",
+              "morphe",
+              "rtl",
+              "zensms"
+            ]
+          },
+          "first_seen": "2026-09-28T17:03:34.552Z"
+        },
+        {
+          "node_type": "item",
           "title": "morphe-app-patches",
           "description": "toidicakhia/morphe-app-patches",
           "children": [],
@@ -5687,8 +5713,8 @@
             "id": 1431779342,
             "language": "Kotlin",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-02T01:04:59Z",
-            "open_issues": 7,
+            "last_commit": "2026-12-03T10:38:50Z",
+            "open_issues": 1,
             "owner": "toidicakhia",
             "repo": "morphe-app-patches",
             "stars": 13,
@@ -5709,7 +5735,7 @@
             "language": "Java",
             "license": null,
             "last_commit": "2026-10-25T20:47:14Z",
-            "open_issues": 3,
+            "open_issues": 2,
             "owner": "mich-de",
             "repo": "openlauncher",
             "stars": 13,
@@ -5872,32 +5898,6 @@
         },
         {
           "node_type": "item",
-          "title": "ggyasin-morphe-patches",
-          "description": "ggYasin/ggyasin-morphe-patches",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Morphe patches maintained by ggYasin",
-            "homepage": "https://github.com/ggYasin/ggyasin-morphe-patches",
-            "id": 1328536238,
-            "language": "Kotlin",
-            "license": "GPL-3.0",
-            "last_commit": "2026-12-01T18:41:40Z",
-            "open_issues": 13,
-            "owner": "ggYasin",
-            "repo": "ggyasin-morphe-patches",
-            "stars": 12,
-            "topics": [
-              "android",
-              "morphe",
-              "rtl",
-              "zensms"
-            ]
-          },
-          "first_seen": "2026-09-28T17:03:34.552Z"
-        },
-        {
-          "node_type": "item",
           "title": "morphe-patches",
           "description": "2eno/morphe-patches",
           "children": [],
@@ -5930,7 +5930,7 @@
             "language": "Java",
             "license": "GPL-3.0",
             "last_commit": "2026-11-29T00:22:14Z",
-            "open_issues": 2,
+            "open_issues": 3,
             "owner": "SysAdminDoc",
             "repo": "HushPine",
             "stars": 12,
@@ -5964,6 +5964,27 @@
             "open_issues": 1,
             "owner": "uta-a",
             "repo": "linimal",
+            "stars": 12,
+            "topics": []
+          },
+          "first_seen": "2026-11-05T16:57:44.860Z"
+        },
+        {
+          "node_type": "item",
+          "title": "ru-apps-patches",
+          "description": "Basil-AS/ru-apps-patches",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Патчи Morphe для российских Android-приложений",
+            "homepage": null,
+            "id": 1404126464,
+            "language": "Kotlin",
+            "license": "GPL-3.0",
+            "last_commit": "2026-12-02T22:46:17Z",
+            "open_issues": 7,
+            "owner": "Basil-AS",
+            "repo": "ru-apps-patches",
             "stars": 12,
             "topics": []
           },
@@ -6052,7 +6073,7 @@
             "id": 1331631487,
             "language": "Kotlin",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-01T00:34:55Z",
+            "last_commit": "2026-12-02T14:16:01Z",
             "open_issues": 6,
             "owner": "WZSE",
             "repo": "aapam-patches",
@@ -6130,6 +6151,53 @@
         },
         {
           "node_type": "item",
+          "title": "hyzor-morphe-patches",
+          "description": "hyzor/hyzor-morphe-patches",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": null,
+            "homepage": null,
+            "id": 1436454618,
+            "language": "Java",
+            "license": "GPL-3.0",
+            "last_commit": "2026-12-02T15:20:01Z",
+            "open_issues": 0,
+            "owner": "hyzor",
+            "repo": "hyzor-morphe-patches",
+            "stars": 11,
+            "topics": []
+          },
+          "first_seen": "2026-10-30T15:22:26.269Z"
+        },
+        {
+          "node_type": "item",
+          "title": "brokenn-patches",
+          "description": "vippium/brokenn-patches",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "🥀 Brokenn patches for apps I love",
+            "homepage": null,
+            "id": 1444320427,
+            "language": "Java",
+            "license": "GPL-3.0",
+            "last_commit": "2026-12-03T03:39:19Z",
+            "open_issues": 6,
+            "owner": "vippium",
+            "repo": "brokenn-patches",
+            "stars": 11,
+            "topics": [
+              "android",
+              "brokenn-patches",
+              "morphe",
+              "morphe-patches"
+            ]
+          },
+          "first_seen": "2026-11-05T16:57:44.860Z"
+        },
+        {
+          "node_type": "item",
           "title": "my-morphe-patches",
           "description": "Mubelotix/my-morphe-patches",
           "children": [],
@@ -6151,27 +6219,6 @@
         },
         {
           "node_type": "item",
-          "title": "ru-apps-patches",
-          "description": "Basil-AS/ru-apps-patches",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Патчи Morphe для российских Android-приложений",
-            "homepage": null,
-            "id": 1404126464,
-            "language": "Kotlin",
-            "license": "GPL-3.0",
-            "last_commit": "2026-10-14T20:59:19Z",
-            "open_issues": 0,
-            "owner": "Basil-AS",
-            "repo": "ru-apps-patches",
-            "stars": 11,
-            "topics": []
-          },
-          "first_seen": "2026-11-05T16:57:44.860Z"
-        },
-        {
-          "node_type": "item",
           "title": "morphe-patches",
           "description": "0x11DFE/morphe-patches",
           "children": [],
@@ -6182,8 +6229,8 @@
             "id": 1460045659,
             "language": "Kotlin",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-24T10:06:14Z",
-            "open_issues": 1,
+            "last_commit": "2026-12-02T14:31:36Z",
+            "open_issues": 0,
             "owner": "0x11DFE",
             "repo": "morphe-patches",
             "stars": 11,
@@ -6344,7 +6391,7 @@
             "id": 1360429630,
             "language": "Java",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-27T09:01:11Z",
+            "last_commit": "2026-12-03T10:42:18Z",
             "open_issues": 0,
             "owner": "Santodan",
             "repo": "santodan-patches",
@@ -6421,27 +6468,6 @@
         },
         {
           "node_type": "item",
-          "title": "hyzor-morphe-patches",
-          "description": "hyzor/hyzor-morphe-patches",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": null,
-            "homepage": null,
-            "id": 1436454618,
-            "language": "Java",
-            "license": "GPL-3.0",
-            "last_commit": "2026-12-02T00:14:53Z",
-            "open_issues": 0,
-            "owner": "hyzor",
-            "repo": "hyzor-morphe-patches",
-            "stars": 10,
-            "topics": []
-          },
-          "first_seen": "2026-10-30T15:22:26.269Z"
-        },
-        {
-          "node_type": "item",
           "title": "revanced-sync-fixes",
           "description": "Krokette/revanced-sync-fixes",
           "children": [],
@@ -6499,7 +6525,7 @@
             "id": 1441429288,
             "language": "Java",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-02T03:54:22Z",
+            "last_commit": "2026-12-03T08:59:14Z",
             "open_issues": 9,
             "owner": "Nich87",
             "repo": "nich87-patches",
@@ -6520,8 +6546,8 @@
             "id": 1440236729,
             "language": "Kotlin",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-01T06:49:13Z",
-            "open_issues": 4,
+            "last_commit": "2026-12-03T00:51:51Z",
+            "open_issues": 1,
             "owner": "MrCool-888",
             "repo": "mrcool-patches",
             "stars": 10,
@@ -6541,8 +6567,8 @@
             "id": 1441194618,
             "language": "Java",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-02T02:36:17Z",
-            "open_issues": 17,
+            "last_commit": "2026-12-03T07:27:32Z",
+            "open_issues": 19,
             "owner": "JoFSlash",
             "repo": "morphe-patches",
             "stars": 10,
@@ -6600,8 +6626,8 @@
             "id": 1441194618,
             "language": "Java",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-02T02:36:17Z",
-            "open_issues": 17,
+            "last_commit": "2026-12-03T07:27:32Z",
+            "open_issues": 19,
             "owner": "JoFSlash",
             "repo": "morphe-patches",
             "stars": 10,
@@ -6625,6 +6651,27 @@
             ]
           },
           "first_seen": "2026-11-05T16:57:44.860Z"
+        },
+        {
+          "node_type": "item",
+          "title": "GLYPHCHEMY",
+          "description": "assc0d3r/GLYPHCHEMY",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Gboard patches that I personally want to use. Everything is Vibecoded. I have made it public if anyone wants to use it. But primarily for personal use",
+            "homepage": "https://assc0d3r.github.io/GLYPHCHEMY",
+            "id": 1437120370,
+            "language": "Java",
+            "license": "NOASSERTION",
+            "last_commit": "2026-12-03T07:25:22Z",
+            "open_issues": 0,
+            "owner": "assc0d3r",
+            "repo": "GLYPHCHEMY",
+            "stars": 10,
+            "topics": []
+          },
+          "first_seen": "2026-11-25T18:51:44.653Z"
         },
         {
           "node_type": "item",
@@ -6853,6 +6900,32 @@
         {
           "node_type": "item",
           "title": "morphe-patches",
+          "description": "ahmedyarub/morphe-patches",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Personal Android app patches for use with Morphe",
+            "homepage": null,
+            "id": 1369769463,
+            "language": "Kotlin",
+            "license": "GPL-3.0",
+            "last_commit": "2026-12-02T16:57:06Z",
+            "open_issues": 8,
+            "owner": "ahmedyarub",
+            "repo": "morphe-patches",
+            "stars": 9,
+            "topics": [
+              "android",
+              "apk-patching",
+              "morphe",
+              "reddit"
+            ]
+          },
+          "first_seen": "2026-09-17T13:49:07.902Z"
+        },
+        {
+          "node_type": "item",
+          "title": "morphe-patches",
           "description": "Plyrs1/morphe-patches",
           "children": [],
           "repo_info": {
@@ -6870,6 +6943,27 @@
             "topics": []
           },
           "first_seen": "2026-09-26T13:24:39.871Z"
+        },
+        {
+          "node_type": "item",
+          "title": "chrome-morphe",
+          "description": "matthewclso/chrome-morphe",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Chrome Morphe: Incognito controls, black mode, true bottom toolbar, and more for Android Chrome.",
+            "homepage": null,
+            "id": 1391652760,
+            "language": "Java",
+            "license": "MIT",
+            "last_commit": "2026-09-30T06:42:12Z",
+            "open_issues": 4,
+            "owner": "matthewclso",
+            "repo": "chrome-morphe",
+            "stars": 9,
+            "topics": []
+          },
+          "first_seen": "2026-09-29T15:08:47.304Z"
         },
         {
           "node_type": "item",
@@ -6904,7 +6998,7 @@
             "id": 1416168587,
             "language": "Python",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-30T02:58:12Z",
+            "last_commit": "2026-12-03T01:03:25Z",
             "open_issues": 5,
             "owner": "pengusto",
             "repo": "penguin-patches",
@@ -6917,32 +7011,6 @@
             ]
           },
           "first_seen": "2026-10-15T13:43:40.531Z"
-        },
-        {
-          "node_type": "item",
-          "title": "brokenn-patches",
-          "description": "vippium/brokenn-patches",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "🥀 Brokenn patches for apps I love",
-            "homepage": null,
-            "id": 1444320427,
-            "language": "Java",
-            "license": "GPL-3.0",
-            "last_commit": "2026-12-01T18:04:31Z",
-            "open_issues": 5,
-            "owner": "vippium",
-            "repo": "brokenn-patches",
-            "stars": 9,
-            "topics": [
-              "android",
-              "brokenn-patches",
-              "morphe",
-              "morphe-patches"
-            ]
-          },
-          "first_seen": "2026-11-05T16:57:44.860Z"
         },
         {
           "node_type": "item",
@@ -6998,12 +7066,33 @@
         },
         {
           "node_type": "item",
+          "title": "smortthings",
+          "description": "neoKushan/smortthings",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Morphe patch: show a Samsung device's LocalThings OwnerPSK on its Edit screen (PoC)",
+            "homepage": null,
+            "id": 1465627305,
+            "language": "Java",
+            "license": "GPL-3.0",
+            "last_commit": "2026-12-01T15:35:45Z",
+            "open_issues": 4,
+            "owner": "neoKushan",
+            "repo": "smortthings",
+            "stars": 9,
+            "topics": []
+          },
+          "first_seen": "2026-11-22T16:43:14.391Z"
+        },
+        {
+          "node_type": "item",
           "title": "morphe-patches-custom",
           "description": "madushas/morphe-patches-custom",
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "Morphe patches for Pdb (pdb.app): premium unlock, ad removal, PairIP bypass and a power-user feature menu.",
+            "description": "Madusha's Android patches for Morphe Manager: privacy, ad and telemetry removal, compatibility fixes, client-side features, and power-user tools across multiple apps.",
             "homepage": null,
             "id": 1424384412,
             "language": "Kotlin",
@@ -7024,7 +7113,7 @@
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "Morphe patches for Pdb (pdb.app): premium unlock, ad removal, PairIP bypass and a power-user feature menu.",
+            "description": "Madusha's Android patches for Morphe Manager: privacy, ad and telemetry removal, compatibility fixes, client-side features, and power-user tools across multiple apps.",
             "homepage": null,
             "id": 1424384412,
             "language": "Kotlin",
@@ -7050,31 +7139,10 @@
             "id": 1412894572,
             "language": "JavaScript",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-01T11:56:27Z",
+            "last_commit": "2026-12-02T07:33:19Z",
             "open_issues": 10,
             "owner": "ysamjo",
             "repo": "morphe-patches",
-            "stars": 9,
-            "topics": []
-          },
-          "first_seen": "2026-11-25T18:51:44.653Z"
-        },
-        {
-          "node_type": "item",
-          "title": "GLYPHCHEMY",
-          "description": "assc0d3r/GLYPHCHEMY",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Gboard patches that I personally want to use. Everything is Vibecoded. I have made it public if anyone wants to use it. But primarily for personal use",
-            "homepage": "https://assc0d3r.github.io/GLYPHCHEMY",
-            "id": 1437120370,
-            "language": "Java",
-            "license": "NOASSERTION",
-            "last_commit": "2026-12-02T02:50:40Z",
-            "open_issues": 0,
-            "owner": "assc0d3r",
-            "repo": "GLYPHCHEMY",
             "stars": 9,
             "topics": []
           },
@@ -7271,24 +7339,32 @@
         },
         {
           "node_type": "item",
-          "title": "chrome-morphe",
-          "description": "matthewclso/chrome-morphe",
+          "title": "lustx-patches",
+          "description": "sqzass/lustx-patches",
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "Chrome Morphe: Incognito controls, black mode, true bottom toolbar, and more for Android Chrome.",
-            "homepage": null,
-            "id": 1391652760,
-            "language": "Java",
-            "license": "MIT",
-            "last_commit": "2026-09-30T06:42:12Z",
-            "open_issues": 3,
-            "owner": "matthewclso",
-            "repo": "chrome-morphe",
+            "description": "*personal* patches for morphe. chances are, things will break. try not to though.",
+            "homepage": "https://morphe.software/add-source?github=sqzass/lustx-patches",
+            "id": 1413768343,
+            "language": "Kotlin",
+            "license": "GPL-3.0",
+            "last_commit": "2026-11-29T04:33:06Z",
+            "open_issues": 4,
+            "owner": "sqzass",
+            "repo": "lustx-patches",
             "stars": 8,
-            "topics": []
+            "topics": [
+              "android",
+              "android-app",
+              "morphe",
+              "morphe-patcher",
+              "morphe-patches",
+              "patch",
+              "patches"
+            ]
           },
-          "first_seen": "2026-09-29T15:08:47.304Z"
+          "first_seen": "2026-10-11T15:08:26.160Z"
         },
         {
           "node_type": "item",
@@ -7385,6 +7461,27 @@
         },
         {
           "node_type": "item",
+          "title": "Saiyan007",
+          "description": "AsrOfficialDev/Saiyan007",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Custom Android app patch collection for Morphe.",
+            "homepage": null,
+            "id": 1442082029,
+            "language": "Kotlin",
+            "license": "GPL-3.0",
+            "last_commit": "2026-11-06T17:32:52Z",
+            "open_issues": 0,
+            "owner": "AsrOfficialDev",
+            "repo": "Saiyan007",
+            "stars": 8,
+            "topics": []
+          },
+          "first_seen": "2026-11-05T16:57:44.860Z"
+        },
+        {
+          "node_type": "item",
           "title": "WhatsApp-share",
           "description": "BOPBOP-glitch/WhatsApp-share",
           "children": [],
@@ -7403,6 +7500,56 @@
             "topics": []
           },
           "first_seen": "2026-11-05T16:57:44.860Z"
+        },
+        {
+          "node_type": "item",
+          "title": "lustx-patches",
+          "description": "sqzass/lustx-patches",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "*personal* patches for morphe. chances are, things will break. try not to though.",
+            "homepage": "https://morphe.software/add-source?github=sqzass/lustx-patches",
+            "id": 1413768343,
+            "language": "Kotlin",
+            "license": "GPL-3.0",
+            "last_commit": "2026-11-29T04:33:06Z",
+            "open_issues": 4,
+            "owner": "sqzass",
+            "repo": "lustx-patches",
+            "stars": 8,
+            "topics": [
+              "android",
+              "android-app",
+              "morphe",
+              "morphe-patcher",
+              "morphe-patches",
+              "patch",
+              "patches"
+            ]
+          },
+          "first_seen": "2026-10-11T15:08:26.160Z"
+        },
+        {
+          "node_type": "item",
+          "title": "morphe-patches",
+          "description": "Nezumi-2711/morphe-patches",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": null,
+            "homepage": null,
+            "id": 1424455263,
+            "language": "Java",
+            "license": "GPL-3.0",
+            "last_commit": "2026-12-02T11:52:59Z",
+            "open_issues": 13,
+            "owner": "Nezumi-2711",
+            "repo": "morphe-patches",
+            "stars": 8,
+            "topics": []
+          },
+          "first_seen": "2026-11-25T18:51:44.653Z"
         },
         {
           "node_type": "item",
@@ -7584,32 +7731,6 @@
         },
         {
           "node_type": "item",
-          "title": "morphe-patches",
-          "description": "ahmedyarub/morphe-patches",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Personal Android app patches for use with Morphe",
-            "homepage": null,
-            "id": 1369769463,
-            "language": "Kotlin",
-            "license": "GPL-3.0",
-            "last_commit": "2026-12-01T20:53:50Z",
-            "open_issues": 7,
-            "owner": "ahmedyarub",
-            "repo": "morphe-patches",
-            "stars": 7,
-            "topics": [
-              "android",
-              "apk-patching",
-              "morphe",
-              "reddit"
-            ]
-          },
-          "first_seen": "2026-09-17T13:49:07.902Z"
-        },
-        {
-          "node_type": "item",
           "title": "hakim-morphe-patches",
           "description": "kim20598/hakim-morphe-patches",
           "children": [],
@@ -7673,35 +7794,6 @@
         },
         {
           "node_type": "item",
-          "title": "lustx-patches",
-          "description": "sqzass/lustx-patches",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "*personal* patches for morphe. chances are, things will break. try not to though.",
-            "homepage": "https://morphe.software/add-source?github=sqzass/lustx-patches",
-            "id": 1413768343,
-            "language": "Kotlin",
-            "license": "GPL-3.0",
-            "last_commit": "2026-11-29T04:33:06Z",
-            "open_issues": 4,
-            "owner": "sqzass",
-            "repo": "lustx-patches",
-            "stars": 7,
-            "topics": [
-              "android",
-              "android-app",
-              "morphe",
-              "morphe-patcher",
-              "morphe-patches",
-              "patch",
-              "patches"
-            ]
-          },
-          "first_seen": "2026-10-11T15:08:26.160Z"
-        },
-        {
-          "node_type": "item",
           "title": "baconreader-reseam-patches",
           "description": "JoanComasFdz/baconreader-reseam-patches",
           "children": [],
@@ -7712,7 +7804,7 @@
             "id": 1429975643,
             "language": "C#",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-30T21:00:06Z",
+            "last_commit": "2026-12-02T09:02:35Z",
             "open_issues": 1,
             "owner": "JoanComasFdz",
             "repo": "baconreader-reseam-patches",
@@ -7733,7 +7825,7 @@
             "id": 1431097134,
             "language": "C#",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-01T15:38:06Z",
+            "last_commit": "2026-12-03T09:05:03Z",
             "open_issues": 4,
             "owner": "JoanComasFdz",
             "repo": "baconreader-morphe-patches",
@@ -7762,6 +7854,66 @@
             "topics": []
           },
           "first_seen": "2026-10-31T14:50:57.182Z"
+        },
+        {
+          "node_type": "item",
+          "title": "notes-morphe-patches",
+          "description": "jibon-k/notes-morphe-patches",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Morphe patches that run Samsung Notes on non-Samsung devices, with pen button actions, folder backup and sync.",
+            "homepage": null,
+            "id": 1439319612,
+            "language": "Java",
+            "license": "GPL-3.0",
+            "last_commit": "2026-11-19T02:17:15Z",
+            "open_issues": 1,
+            "owner": "jibon-k",
+            "repo": "notes-morphe-patches",
+            "stars": 7,
+            "topics": [
+              "android",
+              "android-application",
+              "gsi",
+              "morphe",
+              "morphe-patches",
+              "pen",
+              "redmi-pad-2",
+              "samsung-notes",
+              "stylus",
+              "sync"
+            ]
+          },
+          "first_seen": "2026-10-31T14:50:57.182Z"
+        },
+        {
+          "node_type": "item",
+          "title": "morphe-patches",
+          "description": "mmenzyns/morphe-patches",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Custom Morphe patches for Android apps",
+            "homepage": null,
+            "id": 1442114001,
+            "language": "Java",
+            "license": "GPL-3.0",
+            "last_commit": "2026-12-02T23:49:03Z",
+            "open_issues": 0,
+            "owner": "mmenzyns",
+            "repo": "morphe-patches",
+            "stars": 7,
+            "topics": [
+              "alza",
+              "alza-cz",
+              "android",
+              "morphe",
+              "morphe-patches",
+              "patches"
+            ]
+          },
+          "first_seen": "2026-11-04T16:37:55.380Z"
         },
         {
           "node_type": "item",
@@ -7817,35 +7969,14 @@
             "id": 1459373148,
             "language": "Kotlin",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-02T06:04:55Z",
-            "open_issues": 3,
+            "last_commit": "2026-12-03T10:35:08Z",
+            "open_issues": 5,
             "owner": "semicoloncolonel",
             "repo": "tv-morphe-patches",
             "stars": 7,
             "topics": []
           },
           "first_seen": "2026-11-20T17:21:49.968Z"
-        },
-        {
-          "node_type": "item",
-          "title": "smortthings",
-          "description": "neoKushan/smortthings",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Morphe patch: show a Samsung device's LocalThings OwnerPSK on its Edit screen (PoC)",
-            "homepage": null,
-            "id": 1465627305,
-            "language": "Java",
-            "license": "GPL-3.0",
-            "last_commit": "2026-12-01T15:35:45Z",
-            "open_issues": 4,
-            "owner": "neoKushan",
-            "repo": "smortthings",
-            "stars": 7,
-            "topics": []
-          },
-          "first_seen": "2026-11-22T16:43:14.391Z"
         },
         {
           "node_type": "item",
@@ -7891,56 +8022,6 @@
         },
         {
           "node_type": "item",
-          "title": "lustx-patches",
-          "description": "sqzass/lustx-patches",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "*personal* patches for morphe. chances are, things will break. try not to though.",
-            "homepage": "https://morphe.software/add-source?github=sqzass/lustx-patches",
-            "id": 1413768343,
-            "language": "Kotlin",
-            "license": "GPL-3.0",
-            "last_commit": "2026-11-29T04:33:06Z",
-            "open_issues": 4,
-            "owner": "sqzass",
-            "repo": "lustx-patches",
-            "stars": 7,
-            "topics": [
-              "android",
-              "android-app",
-              "morphe",
-              "morphe-patcher",
-              "morphe-patches",
-              "patch",
-              "patches"
-            ]
-          },
-          "first_seen": "2026-10-11T15:08:26.160Z"
-        },
-        {
-          "node_type": "item",
-          "title": "morphe-patches",
-          "description": "Nezumi-2711/morphe-patches",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": null,
-            "homepage": null,
-            "id": 1424455263,
-            "language": "Java",
-            "license": "GPL-3.0",
-            "last_commit": "2026-12-01T14:21:12Z",
-            "open_issues": 11,
-            "owner": "Nezumi-2711",
-            "repo": "morphe-patches",
-            "stars": 7,
-            "topics": []
-          },
-          "first_seen": "2026-11-25T18:51:44.653Z"
-        },
-        {
-          "node_type": "item",
           "title": "morphe-patches-template",
           "description": "RoundSalmon4/morphe-patches-template",
           "children": [],
@@ -7972,8 +8053,8 @@
             "id": 1459188070,
             "language": "Java",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-02T02:50:25Z",
-            "open_issues": 6,
+            "last_commit": "2026-12-03T07:38:24Z",
+            "open_issues": 8,
             "owner": "Ramik4",
             "repo": "rlx-patches",
             "stars": 7,
@@ -8030,6 +8111,44 @@
               "telemetry-off",
               "themes",
               "xposed-alternative"
+            ]
+          },
+          "first_seen": "2026-11-27T18:29:55.247Z"
+        },
+        {
+          "node_type": "item",
+          "title": "Rambler-Bangla",
+          "description": "muhib-karim/Rambler-Bangla",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Bengali-first 3-mode Rambler+ voice typing & 60-patch Morphe suite for Gboard 18.5.4 — custom Patches UI, AMOLED dark, @mentions, drag clipboard, hide icon & SHA-256 About auto-updater.",
+            "homepage": "https://muhib-karim.github.io/Rambler-Bangla/",
+            "id": 1377429265,
+            "language": "Java",
+            "license": "GPL-3.0",
+            "last_commit": "2026-12-02T21:57:58Z",
+            "open_issues": 0,
+            "owner": "muhib-karim",
+            "repo": "Rambler-Bangla",
+            "stars": 7,
+            "topics": [
+              "amoled",
+              "android",
+              "apk-patching",
+              "bangla",
+              "bengali",
+              "gboard",
+              "java",
+              "keyboard",
+              "kotlin",
+              "morphe",
+              "morphe-patches",
+              "phonetic",
+              "python",
+              "rambler",
+              "smali",
+              "voice-typing"
             ]
           },
           "first_seen": "2026-11-27T18:29:55.247Z"
@@ -8196,7 +8315,7 @@
             "id": 1307092309,
             "language": "Kotlin",
             "license": null,
-            "last_commit": "2026-11-29T17:40:12Z",
+            "last_commit": "2026-12-03T05:16:47Z",
             "open_issues": 3,
             "owner": "JonnyVR1",
             "repo": "morph-patches",
@@ -8302,7 +8421,7 @@
             "language": "Kotlin",
             "license": "GPL-3.0",
             "last_commit": "2026-12-01T22:35:20Z",
-            "open_issues": 6,
+            "open_issues": 7,
             "owner": "Thewanwan",
             "repo": "bestapp",
             "stars": 6,
@@ -8314,6 +8433,27 @@
             ]
           },
           "first_seen": "2026-09-23T13:53:17.690Z"
+        },
+        {
+          "node_type": "item",
+          "title": "morphe-patches",
+          "description": "testiwy268/morphe-patches",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": null,
+            "homepage": null,
+            "id": 1305912064,
+            "language": "Kotlin",
+            "license": "GPL-3.0",
+            "last_commit": "2026-09-01T17:49:55Z",
+            "open_issues": 6,
+            "owner": "testiwy268",
+            "repo": "morphe-patches",
+            "stars": 6,
+            "topics": []
+          },
+          "first_seen": "2026-09-26T13:24:39.871Z"
         },
         {
           "node_type": "item",
@@ -8551,38 +8691,6 @@
         },
         {
           "node_type": "item",
-          "title": "notes-morphe-patches",
-          "description": "jibon-k/notes-morphe-patches",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Morphe patches that run Samsung Notes on non-Samsung devices, with pen button actions, folder backup and sync.",
-            "homepage": null,
-            "id": 1439319612,
-            "language": "Java",
-            "license": "GPL-3.0",
-            "last_commit": "2026-11-19T02:17:15Z",
-            "open_issues": 1,
-            "owner": "jibon-k",
-            "repo": "notes-morphe-patches",
-            "stars": 6,
-            "topics": [
-              "android",
-              "android-application",
-              "gsi",
-              "morphe",
-              "morphe-patches",
-              "pen",
-              "redmi-pad-2",
-              "samsung-notes",
-              "stylus",
-              "sync"
-            ]
-          },
-          "first_seen": "2026-10-31T14:50:57.182Z"
-        },
-        {
-          "node_type": "item",
           "title": "aniskip-stremio",
           "description": "azksama/aniskip-stremio",
           "children": [],
@@ -8656,7 +8764,7 @@
             "id": 1452105320,
             "language": "Java",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-01T09:08:45Z",
+            "last_commit": "2026-12-03T06:24:19Z",
             "open_issues": 0,
             "owner": "zimza1abim",
             "repo": "kanye-morphe-patches",
@@ -8709,7 +8817,7 @@
             "id": 1461997755,
             "language": "Java",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-28T16:50:50Z",
+            "last_commit": "2026-12-03T02:16:11Z",
             "open_issues": 0,
             "owner": "MojiRS",
             "repo": "morphe-rif-patches",
@@ -8870,44 +8978,6 @@
             ]
           },
           "first_seen": "2026-11-25T18:51:44.653Z"
-        },
-        {
-          "node_type": "item",
-          "title": "Rambler-Bangla",
-          "description": "muhib-karim/Rambler-Bangla",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Bengali-first 3-mode Rambler+ voice typing & 60-patch Morphe suite for Gboard 18.5.4 — custom Patches UI, AMOLED dark, @mentions, drag clipboard, hide icon & SHA-256 About auto-updater.",
-            "homepage": "https://muhib-karim.github.io/Rambler-Bangla/",
-            "id": 1377429265,
-            "language": "Java",
-            "license": "GPL-3.0",
-            "last_commit": "2026-12-02T06:13:03Z",
-            "open_issues": 1,
-            "owner": "muhib-karim",
-            "repo": "Rambler-Bangla",
-            "stars": 6,
-            "topics": [
-              "amoled",
-              "android",
-              "apk-patching",
-              "bangla",
-              "bengali",
-              "gboard",
-              "java",
-              "keyboard",
-              "kotlin",
-              "morphe",
-              "morphe-patches",
-              "phonetic",
-              "python",
-              "rambler",
-              "smali",
-              "voice-typing"
-            ]
-          },
-          "first_seen": "2026-11-27T18:29:55.247Z"
         },
         {
           "node_type": "item",
@@ -9235,6 +9305,27 @@
             "open_issues": 6,
             "owner": "subenoeva",
             "repo": "roadsync-patches",
+            "stars": 5,
+            "topics": []
+          },
+          "first_seen": "2026-08-28T20:26:15.028Z"
+        },
+        {
+          "node_type": "item",
+          "title": "morphe-patches",
+          "description": "jaredcat/morphe-patches",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": null,
+            "homepage": null,
+            "id": 1346853639,
+            "language": "Kotlin",
+            "license": "GPL-3.0",
+            "last_commit": "2026-11-01T16:15:26Z",
+            "open_issues": 6,
+            "owner": "jaredcat",
+            "repo": "morphe-patches",
             "stars": 5,
             "topics": []
           },
@@ -9656,7 +9747,7 @@
             "id": 1441429018,
             "language": "Java",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-02T01:58:09Z",
+            "last_commit": "2026-12-03T06:22:02Z",
             "open_issues": 1,
             "owner": "XBadFellaX",
             "repo": "BadFella-Patches",
@@ -9761,34 +9852,6 @@
         },
         {
           "node_type": "item",
-          "title": "morphe-patches",
-          "description": "mmenzyns/morphe-patches",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Custom Morphe patches for Android apps",
-            "homepage": null,
-            "id": 1442114001,
-            "language": "Java",
-            "license": "GPL-3.0",
-            "last_commit": "2026-12-01T17:15:05Z",
-            "open_issues": 0,
-            "owner": "mmenzyns",
-            "repo": "morphe-patches",
-            "stars": 5,
-            "topics": [
-              "alza",
-              "alza-cz",
-              "android",
-              "morphe",
-              "morphe-patches",
-              "patches"
-            ]
-          },
-          "first_seen": "2026-11-04T16:37:55.380Z"
-        },
-        {
-          "node_type": "item",
           "title": "LiquidMusic",
           "description": "myvoow/LiquidMusic",
           "children": [],
@@ -9803,27 +9866,6 @@
             "open_issues": 4,
             "owner": "myvoow",
             "repo": "LiquidMusic",
-            "stars": 5,
-            "topics": []
-          },
-          "first_seen": "2026-11-05T16:57:44.860Z"
-        },
-        {
-          "node_type": "item",
-          "title": "Saiyan007",
-          "description": "AsrOfficialDev/Saiyan007",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Custom Android app patch collection for Morphe.",
-            "homepage": null,
-            "id": 1442082029,
-            "language": "Kotlin",
-            "license": "GPL-3.0",
-            "last_commit": "2026-11-06T17:32:52Z",
-            "open_issues": 0,
-            "owner": "AsrOfficialDev",
-            "repo": "Saiyan007",
             "stars": 5,
             "topics": []
           },
@@ -9950,8 +9992,8 @@
             "id": 1466079728,
             "language": "Kotlin",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-01T21:09:13Z",
-            "open_issues": 5,
+            "last_commit": "2026-12-02T15:27:57Z",
+            "open_issues": 3,
             "owner": "Ser1-1y",
             "repo": "nyandex",
             "stars": 5,
@@ -10227,27 +10269,6 @@
         },
         {
           "node_type": "item",
-          "title": "Morphe-Portal-Patches-New",
-          "description": "BlazeFTL/Morphe-Portal-Patches-New",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Custom Morphe patches for Meta Portal apps: Custom DPI for YouTube / YouTube Music.",
-            "homepage": null,
-            "id": 1329433299,
-            "language": "Kotlin",
-            "license": "GPL-3.0",
-            "last_commit": "2026-12-01T07:42:37Z",
-            "open_issues": 4,
-            "owner": "BlazeFTL",
-            "repo": "Morphe-Portal-Patches-New",
-            "stars": 4,
-            "topics": []
-          },
-          "first_seen": "2026-08-28T20:26:15.028Z"
-        },
-        {
-          "node_type": "item",
           "title": "morphe-patches",
           "description": "Kecerim24/morphe-patches",
           "children": [],
@@ -10304,27 +10325,6 @@
             "open_issues": 4,
             "owner": "canh0chua",
             "repo": "Morphe-patches",
-            "stars": 4,
-            "topics": []
-          },
-          "first_seen": "2026-08-28T20:26:15.028Z"
-        },
-        {
-          "node_type": "item",
-          "title": "morphe-patches",
-          "description": "jaredcat/morphe-patches",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": null,
-            "homepage": null,
-            "id": 1346853639,
-            "language": "Kotlin",
-            "license": "GPL-3.0",
-            "last_commit": "2026-11-01T16:15:26Z",
-            "open_issues": 6,
-            "owner": "jaredcat",
-            "repo": "morphe-patches",
             "stars": 4,
             "topics": []
           },
@@ -10406,7 +10406,7 @@
             "language": "Kotlin",
             "license": "GPL-3.0",
             "last_commit": "2026-08-11T11:44:36Z",
-            "open_issues": 1,
+            "open_issues": 2,
             "owner": "Jeff-tek",
             "repo": "jeff-patches",
             "stars": 4,
@@ -10447,7 +10447,7 @@
             "id": 1376593563,
             "language": "Java",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-01T16:36:14Z",
+            "last_commit": "2026-12-02T13:03:09Z",
             "open_issues": 7,
             "owner": "FoxxoOwO",
             "repo": "foxxo-patches",
@@ -10501,6 +10501,27 @@
             ]
           },
           "first_seen": "2026-09-26T13:24:39.871Z"
+        },
+        {
+          "node_type": "item",
+          "title": "morphe-patches",
+          "description": "Adish08/morphe-patches",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": null,
+            "homepage": null,
+            "id": 1390174159,
+            "language": "Kotlin",
+            "license": "GPL-3.0",
+            "last_commit": "2026-12-01T09:29:48Z",
+            "open_issues": 2,
+            "owner": "Adish08",
+            "repo": "morphe-patches",
+            "stars": 4,
+            "topics": []
+          },
+          "first_seen": "2026-09-28T17:03:34.552Z"
         },
         {
           "node_type": "item",
@@ -10665,6 +10686,27 @@
             ]
           },
           "first_seen": "2026-10-18T12:48:39.738Z"
+        },
+        {
+          "node_type": "item",
+          "title": "Telegram-X-Morphe",
+          "description": "Shahriar-0/Telegram-X-Morphe",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "morphe patch for telegram x, fuck ads",
+            "homepage": null,
+            "id": 1428875020,
+            "language": "Kotlin",
+            "license": "GPL-3.0",
+            "last_commit": "2026-12-03T10:03:13Z",
+            "open_issues": 3,
+            "owner": "Shahriar-0",
+            "repo": "Telegram-X-Morphe",
+            "stars": 4,
+            "topics": []
+          },
+          "first_seen": "2026-10-22T14:08:04.905Z"
         },
         {
           "node_type": "item",
@@ -10931,10 +10973,10 @@
             "description": "Morphe patches for SmartLife (com.tuya.smartlife): hide the AI assistant, remove ads and disable telemetry.",
             "homepage": null,
             "id": 1437840612,
-            "language": "Kotlin",
+            "language": "Java",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-02T01:43:31Z",
-            "open_issues": 16,
+            "last_commit": "2026-12-03T06:03:13Z",
+            "open_issues": 12,
             "owner": "Fuku856",
             "repo": "smartlife-patches",
             "stars": 4,
@@ -11012,7 +11054,7 @@
             "id": 1441323812,
             "language": "Java",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-02T03:03:11Z",
+            "last_commit": "2026-12-03T07:49:15Z",
             "open_issues": 1,
             "owner": "Mlkem",
             "repo": "Morphe",
@@ -11349,6 +11391,52 @@
         },
         {
           "node_type": "item",
+          "title": "facebook-morphe-patches",
+          "description": "Just-a-lurker/facebook-morphe-patches",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Ad-removal patches for Facebook (Morphe)",
+            "homepage": null,
+            "id": 1449359499,
+            "language": "Kotlin",
+            "license": "GPL-3.0",
+            "last_commit": "2026-11-21T14:06:01Z",
+            "open_issues": 0,
+            "owner": "Just-a-lurker",
+            "repo": "facebook-morphe-patches",
+            "stars": 4,
+            "topics": [
+              "facebook",
+              "morphe",
+              "morphe-patches"
+            ]
+          },
+          "first_seen": "2026-11-11T16:39:58.726Z"
+        },
+        {
+          "node_type": "item",
+          "title": "bugsmith-morphe-patches",
+          "description": "thebugsmith/bugsmith-morphe-patches",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Patches for apps I like for use with morphe.",
+            "homepage": null,
+            "id": 1453036493,
+            "language": "Kotlin",
+            "license": "GPL-3.0",
+            "last_commit": "2026-12-02T07:10:44Z",
+            "open_issues": 0,
+            "owner": "thebugsmith",
+            "repo": "bugsmith-morphe-patches",
+            "stars": 4,
+            "topics": []
+          },
+          "first_seen": "2026-11-14T15:22:07.284Z"
+        },
+        {
+          "node_type": "item",
           "title": "D-moniakPatches-dev",
           "description": "SatanMerde/D-moniakPatches-dev",
           "children": [],
@@ -11402,7 +11490,7 @@
             "language": "Kotlin",
             "license": "GPL-3.0",
             "last_commit": "2026-12-01T21:19:12Z",
-            "open_issues": 3,
+            "open_issues": 4,
             "owner": "akkay-dev",
             "repo": "morphe-patches",
             "stars": 4,
@@ -11516,7 +11604,7 @@
             "id": 1376983198,
             "language": "Kotlin",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-01T07:52:04Z",
+            "last_commit": "2026-12-02T23:11:33Z",
             "open_issues": 4,
             "owner": "ElectroHeavenVN",
             "repo": "morphe-patches",
@@ -11545,6 +11633,27 @@
             "topics": [
               "morphe"
             ]
+          },
+          "first_seen": "2026-11-25T18:51:44.653Z"
+        },
+        {
+          "node_type": "item",
+          "title": "LegheFC-Morphe-Patches",
+          "description": "Edoardo9708/LegheFC-Morphe-Patches",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Test patches ",
+            "homepage": null,
+            "id": 1428678530,
+            "language": "Kotlin",
+            "license": "GPL-3.0",
+            "last_commit": "2026-12-01T23:41:52Z",
+            "open_issues": 6,
+            "owner": "Edoardo9708",
+            "repo": "LegheFC-Morphe-Patches",
+            "stars": 4,
+            "topics": []
           },
           "first_seen": "2026-11-25T18:51:44.653Z"
         },
@@ -11602,7 +11711,7 @@
             "id": 1470974840,
             "language": "Kotlin",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-01T21:09:36Z",
+            "last_commit": "2026-12-02T22:36:18Z",
             "open_issues": 8,
             "owner": "Parideboy",
             "repo": "macrofactor-patches",
@@ -11641,6 +11750,27 @@
         },
         {
           "node_type": "item",
+          "title": "brave-patches",
+          "description": "beepboopmachine/brave-patches",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Morphe patches for Brave Browser Android (v1.100.58) featuring native Media & HLS downloader, AMOLED theme, debloating, and performance hardening.",
+            "homepage": null,
+            "id": 1470885676,
+            "language": "Java",
+            "license": "GPL-3.0",
+            "last_commit": "2026-11-25T12:21:19Z",
+            "open_issues": 2,
+            "owner": "beepboopmachine",
+            "repo": "brave-patches",
+            "stars": 4,
+            "topics": []
+          },
+          "first_seen": "2026-11-26T18:40:18.503Z"
+        },
+        {
+          "node_type": "item",
           "title": "AWT-Morphe",
           "description": "AWTMODS/AWT-Morphe",
           "children": [],
@@ -11651,7 +11781,7 @@
             "id": 1472749296,
             "language": "Kotlin",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-01T12:07:28Z",
+            "last_commit": "2026-12-02T21:36:14Z",
             "open_issues": 3,
             "owner": "AWTMODS",
             "repo": "AWT-Morphe",
@@ -11659,6 +11789,69 @@
             "topics": []
           },
           "first_seen": "2026-11-27T18:29:55.247Z"
+        },
+        {
+          "node_type": "item",
+          "title": "yt-kids-morphe-patches",
+          "description": "titaniumgui/yt-kids-morphe-patches",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Morphe patches for YouTube Kids: channel allow-list (only parent-approved channels) and side-by-side install",
+            "homepage": null,
+            "id": 1475288857,
+            "language": "Java",
+            "license": "GPL-3.0",
+            "last_commit": "2026-12-01T16:48:02Z",
+            "open_issues": 2,
+            "owner": "titaniumgui",
+            "repo": "yt-kids-morphe-patches",
+            "stars": 4,
+            "topics": []
+          },
+          "first_seen": "2026-11-28T17:13:06.096Z"
+        },
+        {
+          "node_type": "item",
+          "title": "zensetting-patches",
+          "description": "MrZen287/zensetting-patches",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": null,
+            "homepage": null,
+            "id": 1475307156,
+            "language": "Java",
+            "license": "GPL-3.0",
+            "last_commit": "2026-12-03T10:44:03Z",
+            "open_issues": 3,
+            "owner": "MrZen287",
+            "repo": "zensetting-patches",
+            "stars": 4,
+            "topics": []
+          },
+          "first_seen": "2026-11-29T17:12:54.929Z"
+        },
+        {
+          "node_type": "item",
+          "title": "simon-morphe",
+          "description": "nawszym/simon-morphe",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": null,
+            "homepage": null,
+            "id": 1476126184,
+            "language": "Java",
+            "license": "GPL-3.0",
+            "last_commit": "2026-11-30T11:56:52Z",
+            "open_issues": 0,
+            "owner": "nawszym",
+            "repo": "simon-morphe",
+            "stars": 4,
+            "topics": []
+          },
+          "first_seen": "2026-11-29T17:12:54.929Z"
         },
         {
           "node_type": "item",
@@ -11996,6 +12189,29 @@
         },
         {
           "node_type": "item",
+          "title": "morphe-patches",
+          "description": "jackblk/morphe-patches",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "just my personal morphe patches",
+            "homepage": null,
+            "id": 1346856852,
+            "language": "Kotlin",
+            "license": "GPL-3.0",
+            "last_commit": "2026-11-01T19:37:21Z",
+            "open_issues": 3,
+            "owner": "jackblk",
+            "repo": "morphe-patches",
+            "stars": 3,
+            "topics": [
+              "morphe-patches"
+            ]
+          },
+          "first_seen": "2026-08-28T20:26:15.028Z"
+        },
+        {
+          "node_type": "item",
           "title": "bruddas-morphe-patches",
           "description": "bruddaa/bruddas-morphe-patches",
           "children": [],
@@ -12256,27 +12472,6 @@
         },
         {
           "node_type": "item",
-          "title": "morphe-patches",
-          "description": "testiwy268/morphe-patches",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": null,
-            "homepage": null,
-            "id": 1305912064,
-            "language": "Kotlin",
-            "license": "GPL-3.0",
-            "last_commit": "2026-09-01T17:49:55Z",
-            "open_issues": 6,
-            "owner": "testiwy268",
-            "repo": "morphe-patches",
-            "stars": 3,
-            "topics": []
-          },
-          "first_seen": "2026-09-26T13:24:39.871Z"
-        },
-        {
-          "node_type": "item",
           "title": "sbs-tv-morphe-patches",
           "description": "Supperelias2/sbs-tv-morphe-patches",
           "children": [],
@@ -12379,27 +12574,6 @@
             "topics": []
           },
           "first_seen": "2026-09-27T14:20:08.557Z"
-        },
-        {
-          "node_type": "item",
-          "title": "morphe-patches",
-          "description": "Adish08/morphe-patches",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": null,
-            "homepage": null,
-            "id": 1390174159,
-            "language": "Kotlin",
-            "license": "GPL-3.0",
-            "last_commit": "2026-12-01T09:29:48Z",
-            "open_issues": 1,
-            "owner": "Adish08",
-            "repo": "morphe-patches",
-            "stars": 3,
-            "topics": []
-          },
-          "first_seen": "2026-09-28T17:03:34.552Z"
         },
         {
           "node_type": "item",
@@ -12676,6 +12850,27 @@
         },
         {
           "node_type": "item",
+          "title": "tiktok-interaction-addons",
+          "description": "BDCrusher/tiktok-interaction-addons",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Independent beta Morphe add-ons for TikTok collections and sound-button actions. Requires compatible HushFeed Settings.",
+            "homepage": null,
+            "id": 1420646505,
+            "language": "Java",
+            "license": "GPL-3.0",
+            "last_commit": "2026-12-03T03:46:10Z",
+            "open_issues": 0,
+            "owner": "BDCrusher",
+            "repo": "tiktok-interaction-addons",
+            "stars": 3,
+            "topics": []
+          },
+          "first_seen": "2026-10-16T13:33:52.559Z"
+        },
+        {
+          "node_type": "item",
           "title": "masajid-patches",
           "description": "loody227/masajid-patches",
           "children": [],
@@ -12697,27 +12892,6 @@
         },
         {
           "node_type": "item",
-          "title": "Telegram-X-Morphe",
-          "description": "Shahriar-0/Telegram-X-Morphe",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "morphe patch for telegram x, fuck ads",
-            "homepage": null,
-            "id": 1428875020,
-            "language": "Kotlin",
-            "license": "GPL-3.0",
-            "last_commit": "2026-12-01T19:31:02Z",
-            "open_issues": 3,
-            "owner": "Shahriar-0",
-            "repo": "Telegram-X-Morphe",
-            "stars": 3,
-            "topics": []
-          },
-          "first_seen": "2026-10-22T14:08:04.905Z"
-        },
-        {
-          "node_type": "item",
           "title": "morphe-patches",
           "description": "jagjordi/morphe-patches",
           "children": [],
@@ -12728,7 +12902,7 @@
             "id": 1431283088,
             "language": "Java",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-02T00:00:29Z",
+            "last_commit": "2026-12-02T10:36:19Z",
             "open_issues": 8,
             "owner": "jagjordi",
             "repo": "morphe-patches",
@@ -12836,7 +13010,7 @@
             "id": 1399414944,
             "language": "Java",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-01T18:14:59Z",
+            "last_commit": "2026-12-03T09:14:14Z",
             "open_issues": 0,
             "owner": "junksidetm",
             "repo": "Gboard-patches",
@@ -12909,7 +13083,7 @@
             "id": 1377783376,
             "language": "Java",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-01T00:57:57Z",
+            "last_commit": "2026-12-03T10:19:48Z",
             "open_issues": 7,
             "owner": "LuckyToShine",
             "repo": "czyeru",
@@ -12959,6 +13133,48 @@
             "topics": []
           },
           "first_seen": "2026-11-04T16:37:55.380Z"
+        },
+        {
+          "node_type": "item",
+          "title": "zerobun-morphe-patches",
+          "description": "zerobun0/zerobun-morphe-patches",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Zerobun Morphe patches - Instagram follower tracker",
+            "homepage": null,
+            "id": 1443544349,
+            "language": "Java",
+            "license": "GPL-3.0",
+            "last_commit": "2026-12-01T18:52:35Z",
+            "open_issues": 3,
+            "owner": "zerobun0",
+            "repo": "zerobun-morphe-patches",
+            "stars": 3,
+            "topics": []
+          },
+          "first_seen": "2026-11-04T16:37:55.380Z"
+        },
+        {
+          "node_type": "item",
+          "title": "veloce-patches",
+          "description": "M4TH1EU/veloce-patches",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": null,
+            "homepage": null,
+            "id": 1437500668,
+            "language": "Kotlin",
+            "license": null,
+            "last_commit": "2026-11-08T10:52:25Z",
+            "open_issues": 0,
+            "owner": "M4TH1EU",
+            "repo": "veloce-patches",
+            "stars": 3,
+            "topics": []
+          },
+          "first_seen": "2026-11-05T16:57:44.860Z"
         },
         {
           "node_type": "item",
@@ -13204,7 +13420,7 @@
             "language": "Kotlin",
             "license": "GPL-3.0",
             "last_commit": "2026-12-02T01:14:27Z",
-            "open_issues": 1,
+            "open_issues": 0,
             "owner": "Ikuradachi",
             "repo": "Kagebili",
             "stars": 3,
@@ -13270,7 +13486,7 @@
             "id": 1446764980,
             "language": "Kotlin",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-01T22:13:39Z",
+            "last_commit": "2026-12-03T10:43:08Z",
             "open_issues": 2,
             "owner": "AJcubes",
             "repo": "morphe-patches",
@@ -13360,31 +13576,6 @@
             "repo": "medium-morphe-patches",
             "stars": 3,
             "topics": []
-          },
-          "first_seen": "2026-11-11T16:39:58.726Z"
-        },
-        {
-          "node_type": "item",
-          "title": "facebook-morphe-patches",
-          "description": "Just-a-lurker/facebook-morphe-patches",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Ad-removal patches for Facebook (Morphe)",
-            "homepage": null,
-            "id": 1449359499,
-            "language": "Kotlin",
-            "license": "GPL-3.0",
-            "last_commit": "2026-11-21T14:06:01Z",
-            "open_issues": 0,
-            "owner": "Just-a-lurker",
-            "repo": "facebook-morphe-patches",
-            "stars": 3,
-            "topics": [
-              "facebook",
-              "morphe",
-              "morphe-patches"
-            ]
           },
           "first_seen": "2026-11-11T16:39:58.726Z"
         },
@@ -13488,8 +13679,8 @@
             "id": 1456547421,
             "language": "Kotlin",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-01T08:36:59Z",
-            "open_issues": 3,
+            "last_commit": "2026-12-02T12:03:26Z",
+            "open_issues": 1,
             "owner": "twelvehouse",
             "repo": "gboard-ios-style-jp-en-morphe-patches",
             "stars": 3,
@@ -13715,7 +13906,7 @@
             "id": 1463862548,
             "language": "Java",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-01T10:18:16Z",
+            "last_commit": "2026-12-02T11:58:03Z",
             "open_issues": 9,
             "owner": "semi-column",
             "repo": "window-shopper",
@@ -14058,7 +14249,7 @@
             "id": 1466978586,
             "language": "Kotlin",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-02T04:35:41Z",
+            "last_commit": "2026-12-03T10:44:09Z",
             "open_issues": 0,
             "owner": "stivencop-lab",
             "repo": "PatchLab",
@@ -14174,27 +14365,6 @@
         },
         {
           "node_type": "item",
-          "title": "LegheFC-Morphe-Patches",
-          "description": "Edoardo9708/LegheFC-Morphe-Patches",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Test patches ",
-            "homepage": null,
-            "id": 1428678530,
-            "language": "Kotlin",
-            "license": "GPL-3.0",
-            "last_commit": "2026-12-01T23:41:52Z",
-            "open_issues": 6,
-            "owner": "Edoardo9708",
-            "repo": "LegheFC-Morphe-Patches",
-            "stars": 3,
-            "topics": []
-          },
-          "first_seen": "2026-11-25T18:51:44.653Z"
-        },
-        {
-          "node_type": "item",
           "title": "Morphe-Patches-by-Modprod",
           "description": "MOD-PROD/Morphe-Patches-by-Modprod",
           "children": [],
@@ -14268,7 +14438,7 @@
             "id": 1466978586,
             "language": "Kotlin",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-02T04:35:41Z",
+            "last_commit": "2026-12-03T10:44:09Z",
             "open_issues": 0,
             "owner": "stivencop-lab",
             "repo": "PatchLab",
@@ -14398,7 +14568,7 @@
             "id": 1466981046,
             "language": "Java",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-01T22:12:55Z",
+            "last_commit": "2026-12-03T04:37:18Z",
             "open_issues": 0,
             "owner": "2kshoka",
             "repo": "morphe-patches",
@@ -14406,27 +14576,6 @@
             "topics": []
           },
           "first_seen": "2026-11-25T18:51:44.653Z"
-        },
-        {
-          "node_type": "item",
-          "title": "brave-patches",
-          "description": "beepboopmachine/brave-patches",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Morphe patches for Brave Browser Android (v1.100.58) featuring native Media & HLS downloader, AMOLED theme, debloating, and performance hardening.",
-            "homepage": null,
-            "id": 1470885676,
-            "language": "Java",
-            "license": "GPL-3.0",
-            "last_commit": "2026-11-25T12:21:19Z",
-            "open_issues": 2,
-            "owner": "beepboopmachine",
-            "repo": "brave-patches",
-            "stars": 3,
-            "topics": []
-          },
-          "first_seen": "2026-11-26T18:40:18.503Z"
         },
         {
           "node_type": "item",
@@ -14461,7 +14610,7 @@
             "id": 1399067012,
             "language": "Java",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-01T02:56:41Z",
+            "last_commit": "2026-12-02T20:46:28Z",
             "open_issues": 1,
             "owner": "aaayd",
             "repo": "waze-custom-patches",
@@ -14469,48 +14618,6 @@
             "topics": []
           },
           "first_seen": "2026-11-26T18:40:18.503Z"
-        },
-        {
-          "node_type": "item",
-          "title": "yt-kids-morphe-patches",
-          "description": "titaniumgui/yt-kids-morphe-patches",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Morphe patches for YouTube Kids: channel allow-list (only parent-approved channels) and side-by-side install",
-            "homepage": null,
-            "id": 1475288857,
-            "language": "Java",
-            "license": "GPL-3.0",
-            "last_commit": "2026-12-01T16:48:02Z",
-            "open_issues": 2,
-            "owner": "titaniumgui",
-            "repo": "yt-kids-morphe-patches",
-            "stars": 3,
-            "topics": []
-          },
-          "first_seen": "2026-11-28T17:13:06.096Z"
-        },
-        {
-          "node_type": "item",
-          "title": "zensetting-patches",
-          "description": "MrZen287/zensetting-patches",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": null,
-            "homepage": null,
-            "id": 1475307156,
-            "language": "Java",
-            "license": "GPL-3.0",
-            "last_commit": "2026-12-02T04:47:29Z",
-            "open_issues": 4,
-            "owner": "MrZen287",
-            "repo": "zensetting-patches",
-            "stars": 3,
-            "topics": []
-          },
-          "first_seen": "2026-11-29T17:12:54.929Z"
         },
         {
           "node_type": "item",
@@ -14524,31 +14631,10 @@
             "id": 1476204932,
             "language": "Kotlin",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-30T17:37:32Z",
+            "last_commit": "2026-12-02T17:43:38Z",
             "open_issues": 0,
             "owner": "dballagi",
             "repo": "load-morphe-patches",
-            "stars": 3,
-            "topics": []
-          },
-          "first_seen": "2026-11-29T17:12:54.929Z"
-        },
-        {
-          "node_type": "item",
-          "title": "simon-morphe",
-          "description": "nawszym/simon-morphe",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": null,
-            "homepage": null,
-            "id": 1476126184,
-            "language": "Java",
-            "license": "GPL-3.0",
-            "last_commit": "2026-11-30T11:56:52Z",
-            "open_issues": 0,
-            "owner": "nawszym",
-            "repo": "simon-morphe",
             "stars": 3,
             "topics": []
           },
@@ -14858,29 +14944,6 @@
               "czech",
               "isic",
               "morphe",
-              "morphe-patches"
-            ]
-          },
-          "first_seen": "2026-08-28T20:26:15.028Z"
-        },
-        {
-          "node_type": "item",
-          "title": "morphe-patches",
-          "description": "jackblk/morphe-patches",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "just my personal morphe patches",
-            "homepage": null,
-            "id": 1346856852,
-            "language": "Kotlin",
-            "license": "GPL-3.0",
-            "last_commit": "2026-11-01T19:37:21Z",
-            "open_issues": 3,
-            "owner": "jackblk",
-            "repo": "morphe-patches",
-            "stars": 2,
-            "topics": [
               "morphe-patches"
             ]
           },
@@ -15312,27 +15375,6 @@
         },
         {
           "node_type": "item",
-          "title": "edge-window-patches",
-          "description": "ymshin-dev/edge-window-patches",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Universal Android display-cutout patch source for Morphe.",
-            "homepage": null,
-            "id": 1386575331,
-            "language": "Lua",
-            "license": "GPL-3.0",
-            "last_commit": "2026-12-01T18:42:35Z",
-            "open_issues": 6,
-            "owner": "ymshin-dev",
-            "repo": "edge-window-patches",
-            "stars": 2,
-            "topics": []
-          },
-          "first_seen": "2026-09-26T13:24:39.871Z"
-        },
-        {
-          "node_type": "item",
           "title": "vibe-patches",
           "description": "0xtalos/vibe-patches",
           "children": [],
@@ -15427,7 +15469,7 @@
             "id": 1401373373,
             "language": "Kotlin",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-01T12:58:52Z",
+            "last_commit": "2026-12-02T11:33:05Z",
             "open_issues": 5,
             "owner": "Rosaldivo",
             "repo": "rosaldivo-morphe-patches",
@@ -15711,27 +15753,6 @@
         },
         {
           "node_type": "item",
-          "title": "tiktok-interaction-addons",
-          "description": "BDCrusher/tiktok-interaction-addons",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Independent beta Morphe add-ons for TikTok collections and sound-button actions. Requires compatible HushFeed Settings.",
-            "homepage": null,
-            "id": 1420646505,
-            "language": "Java",
-            "license": "GPL-3.0",
-            "last_commit": "2026-11-24T20:04:30Z",
-            "open_issues": 0,
-            "owner": "BDCrusher",
-            "repo": "tiktok-interaction-addons",
-            "stars": 2,
-            "topics": []
-          },
-          "first_seen": "2026-10-16T13:33:52.559Z"
-        },
-        {
-          "node_type": "item",
           "title": "brave-immersive-statusbar",
           "description": "thrkingunknown/brave-immersive-statusbar",
           "children": [],
@@ -15889,7 +15910,7 @@
             "id": 1430612906,
             "language": "Java",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-01T20:49:53Z",
+            "last_commit": "2026-12-03T08:42:19Z",
             "open_issues": 3,
             "owner": "Prisoner-24601",
             "repo": "custom-morphe-patches",
@@ -15976,7 +15997,7 @@
             "id": 1436304145,
             "language": "Java",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-01T20:31:15Z",
+            "last_commit": "2026-12-03T03:59:44Z",
             "open_issues": 5,
             "owner": "ca-za",
             "repo": "morphe-yt-dlna",
@@ -16189,7 +16210,7 @@
             "id": 1444672655,
             "language": "Java",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-01T23:42:30Z",
+            "last_commit": "2026-12-03T07:04:11Z",
             "open_issues": 7,
             "owner": "Jeroenimo02",
             "repo": "Wordfeud-Word-Finder",
@@ -16197,48 +16218,6 @@
             "topics": []
           },
           "first_seen": "2026-11-04T16:37:55.380Z"
-        },
-        {
-          "node_type": "item",
-          "title": "zerobun-morphe-patches",
-          "description": "zerobun0/zerobun-morphe-patches",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Zerobun Morphe patches - Instagram follower tracker",
-            "homepage": null,
-            "id": 1443544349,
-            "language": "Java",
-            "license": "GPL-3.0",
-            "last_commit": "2026-12-01T18:52:35Z",
-            "open_issues": 3,
-            "owner": "zerobun0",
-            "repo": "zerobun-morphe-patches",
-            "stars": 2,
-            "topics": []
-          },
-          "first_seen": "2026-11-04T16:37:55.380Z"
-        },
-        {
-          "node_type": "item",
-          "title": "veloce-patches",
-          "description": "M4TH1EU/veloce-patches",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": null,
-            "homepage": null,
-            "id": 1437500668,
-            "language": "Kotlin",
-            "license": null,
-            "last_commit": "2026-11-08T10:52:25Z",
-            "open_issues": 0,
-            "owner": "M4TH1EU",
-            "repo": "veloce-patches",
-            "stars": 2,
-            "topics": []
-          },
-          "first_seen": "2026-11-05T16:57:44.860Z"
         },
         {
           "node_type": "item",
@@ -16589,7 +16568,7 @@
             "language": "Kotlin",
             "license": "GPL-3.0",
             "last_commit": "2026-12-01T00:59:13Z",
-            "open_issues": 5,
+            "open_issues": 6,
             "owner": "vipulog",
             "repo": "ezykam-patches",
             "stars": 2,
@@ -16987,7 +16966,7 @@
             "id": 1449345046,
             "language": "Java",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-02T04:13:56Z",
+            "last_commit": "2026-12-02T07:59:58Z",
             "open_issues": 0,
             "owner": "bryceaspringfield",
             "repo": "morphe",
@@ -17071,7 +17050,7 @@
             "id": 1450152666,
             "language": "Java",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-30T20:40:39Z",
+            "last_commit": "2026-12-03T09:21:20Z",
             "open_issues": 1,
             "owner": "edbfi",
             "repo": "apk-patches",
@@ -17092,7 +17071,7 @@
             "id": 1450334964,
             "language": "Kotlin",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-10T16:29:15Z",
+            "last_commit": "2026-12-02T09:07:43Z",
             "open_issues": 0,
             "owner": "wizzwuz",
             "repo": "morphe-patch",
@@ -17239,7 +17218,7 @@
             "id": 1449949221,
             "language": "Kotlin",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-01T00:52:43Z",
+            "last_commit": "2026-12-02T16:09:37Z",
             "open_issues": 3,
             "owner": "ghostknow",
             "repo": "morphe-lihkg-patches",
@@ -17481,27 +17460,6 @@
         },
         {
           "node_type": "item",
-          "title": "bugsmith-morphe-patches",
-          "description": "thebugsmith/bugsmith-morphe-patches",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Patches for apps I like for use with morphe.",
-            "homepage": null,
-            "id": 1453036493,
-            "language": "Kotlin",
-            "license": "GPL-3.0",
-            "last_commit": "2026-12-02T04:05:42Z",
-            "open_issues": 0,
-            "owner": "thebugsmith",
-            "repo": "bugsmith-morphe-patches",
-            "stars": 2,
-            "topics": []
-          },
-          "first_seen": "2026-11-14T15:22:07.284Z"
-        },
-        {
-          "node_type": "item",
           "title": "niagara-left-patches",
           "description": "theodotdot/niagara-left-patches",
           "children": [],
@@ -17671,7 +17629,7 @@
             "id": 1454775675,
             "language": "Kotlin",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-30T19:37:43Z",
+            "last_commit": "2026-12-02T21:45:50Z",
             "open_issues": 0,
             "owner": "brandonp2412",
             "repo": "instagram-patches",
@@ -18124,7 +18082,7 @@
             "id": 1462043698,
             "language": "Kotlin",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-01T02:49:58Z",
+            "last_commit": "2026-12-02T12:59:18Z",
             "open_issues": 3,
             "owner": "xiliav",
             "repo": "bens-morphe-patches",
@@ -18145,7 +18103,7 @@
             "id": 1461872743,
             "language": "Java",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-17T22:26:10Z",
+            "last_commit": "2026-12-03T07:41:23Z",
             "open_issues": 0,
             "owner": "DrTron1c",
             "repo": "reddit-user-insights",
@@ -18229,8 +18187,8 @@
             "id": 1461324512,
             "language": "Kotlin",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-01T04:18:42Z",
-            "open_issues": 4,
+            "last_commit": "2026-12-03T00:48:16Z",
+            "open_issues": 2,
             "owner": "Arkert",
             "repo": "arkert-patches",
             "stars": 2,
@@ -18486,7 +18444,7 @@
             "id": 1417326567,
             "language": "Python",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-01T21:48:35Z",
+            "last_commit": "2026-12-03T06:18:57Z",
             "open_issues": 0,
             "owner": "rikunode",
             "repo": "hoshiori",
@@ -18507,7 +18465,7 @@
             "id": 1465076537,
             "language": "Java",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-01T09:45:31Z",
+            "last_commit": "2026-12-03T06:29:23Z",
             "open_issues": 0,
             "owner": "rikunode",
             "repo": "futatabi",
@@ -18771,7 +18729,7 @@
             "id": 1450152666,
             "language": "Java",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-30T20:40:39Z",
+            "last_commit": "2026-12-03T09:21:20Z",
             "open_issues": 1,
             "owner": "edbfi",
             "repo": "apk-patches",
@@ -19019,7 +18977,7 @@
             "id": 1471479923,
             "language": "Kotlin",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-01T00:38:25Z",
+            "last_commit": "2026-12-03T03:25:10Z",
             "open_issues": 2,
             "owner": "RyuuseiAkira",
             "repo": "w3s-patches",
@@ -19030,8 +18988,8 @@
         },
         {
           "node_type": "item",
-          "title": "amazon-amoled-patches",
-          "description": "Axandel/amazon-amoled-patches",
+          "title": "axandel-patches",
+          "description": "Axandel/axandel-patches",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -19040,10 +18998,10 @@
             "id": 1468875823,
             "language": "Java",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-01T13:42:32Z",
+            "last_commit": "2026-12-03T09:24:47Z",
             "open_issues": 3,
             "owner": "Axandel",
-            "repo": "amazon-amoled-patches",
+            "repo": "axandel-patches",
             "stars": 2,
             "topics": []
           },
@@ -19061,12 +19019,16 @@
             "id": 1471195861,
             "language": "Java",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-02T03:28:33Z",
+            "last_commit": "2026-12-03T09:22:42Z",
             "open_issues": 0,
             "owner": "havaem",
             "repo": "Gboard-patches",
             "stars": 2,
-            "topics": []
+            "topics": [
+              "custom-stickers",
+              "gboard",
+              "mod"
+            ]
           },
           "first_seen": "2026-11-26T18:40:18.503Z"
         },
@@ -19086,6 +19048,48 @@
             "open_issues": 0,
             "owner": "Christianzz4603",
             "repo": "Levi-Patches",
+            "stars": 2,
+            "topics": []
+          },
+          "first_seen": "2026-11-26T18:40:18.503Z"
+        },
+        {
+          "node_type": "item",
+          "title": "M3-Redesign",
+          "description": "iAmGodKiller/M3-Redesign",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "M3-Redesign",
+            "homepage": null,
+            "id": 1469640942,
+            "language": "Java",
+            "license": "NOASSERTION",
+            "last_commit": "2026-12-03T07:51:43Z",
+            "open_issues": 0,
+            "owner": "iAmGodKiller",
+            "repo": "M3-Redesign",
+            "stars": 2,
+            "topics": []
+          },
+          "first_seen": "2026-11-26T18:40:18.503Z"
+        },
+        {
+          "node_type": "item",
+          "title": "morphe-patches-smtgpm",
+          "description": "smtgpm/morphe-patches-smtgpm",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": null,
+            "homepage": null,
+            "id": 1470038851,
+            "language": "Kotlin",
+            "license": "GPL-3.0",
+            "last_commit": "2026-12-02T15:45:09Z",
+            "open_issues": 0,
+            "owner": "smtgpm",
+            "repo": "morphe-patches-smtgpm",
             "stars": 2,
             "topics": []
           },
@@ -19145,7 +19149,7 @@
             "id": 1454775675,
             "language": "Kotlin",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-30T19:37:43Z",
+            "last_commit": "2026-12-02T21:45:50Z",
             "open_issues": 0,
             "owner": "brandonp2412",
             "repo": "instagram-patches",
@@ -19240,27 +19244,6 @@
         },
         {
           "node_type": "item",
-          "title": "whatsapp",
-          "description": "mridwanfirdaus2603/whatsapp",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": null,
-            "homepage": null,
-            "id": 1472063075,
-            "language": "Java",
-            "license": "GPL-3.0",
-            "last_commit": "2026-12-01T21:48:54Z",
-            "open_issues": 5,
-            "owner": "mridwanfirdaus2603",
-            "repo": "whatsapp",
-            "stars": 2,
-            "topics": []
-          },
-          "first_seen": "2026-11-27T18:29:55.247Z"
-        },
-        {
-          "node_type": "item",
           "title": "MorphePatches",
           "description": "XiONDiGiTaL/MorphePatches",
           "children": [],
@@ -19317,14 +19300,37 @@
             "id": 1467533793,
             "language": "Kotlin",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-02T05:21:30Z",
-            "open_issues": 0,
+            "last_commit": "2026-12-03T02:54:14Z",
+            "open_issues": 1,
             "owner": "HaiGH-Space",
             "repo": "morphe-patches",
             "stars": 2,
             "topics": []
           },
           "first_seen": "2026-11-29T17:12:54.929Z"
+        },
+        {
+          "node_type": "item",
+          "title": "aura-vinland-mobile",
+          "description": "GiulioFreitaS/aura-vinland-mobile",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Tema AURA Vinland para o Spotify no Android com Spicetify e Morphe.",
+            "homepage": null,
+            "id": 1476335461,
+            "language": "Java",
+            "license": null,
+            "last_commit": "2026-11-29T07:06:52Z",
+            "open_issues": 0,
+            "owner": "GiulioFreitaS",
+            "repo": "aura-vinland-mobile",
+            "stars": 2,
+            "topics": [
+              "spicetify-themes"
+            ]
+          },
+          "first_seen": "2026-11-30T21:41:44.104Z"
         },
         {
           "node_type": "item",
@@ -19514,6 +19520,27 @@
             "topics": []
           },
           "first_seen": "2026-08-28T20:26:15.028Z"
+        },
+        {
+          "node_type": "item",
+          "title": "edge-window-patches",
+          "description": "ymshin-dev/edge-window-patches",
+          "children": [],
+          "repo_info": {
+            "archived": true,
+            "description": "Universal Android display-cutout patch source for Morphe.",
+            "homepage": null,
+            "id": 1386575331,
+            "language": "Lua",
+            "license": "GPL-3.0",
+            "last_commit": "2026-12-01T18:42:35Z",
+            "open_issues": 6,
+            "owner": "ymshin-dev",
+            "repo": "edge-window-patches",
+            "stars": 2,
+            "topics": []
+          },
+          "first_seen": "2026-09-26T13:24:39.871Z"
         },
         {
           "node_type": "item",
@@ -19989,7 +20016,7 @@
             "id": 1428139766,
             "language": "Java",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-30T15:44:46Z",
+            "last_commit": "2026-12-03T04:00:54Z",
             "open_issues": 0,
             "owner": "Qutaiba-Khader",
             "repo": "stremio-subs-patches",
@@ -20382,8 +20409,8 @@
             "id": 1422228569,
             "language": "Kotlin",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-26T09:37:01Z",
-            "open_issues": 3,
+            "last_commit": "2026-12-03T03:08:33Z",
+            "open_issues": 4,
             "owner": "byDimasik",
             "repo": "vk-video-revanced-patches",
             "stars": 1,
@@ -20466,7 +20493,7 @@
             "id": 1450288292,
             "language": "Java",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-08T14:40:56Z",
+            "last_commit": "2026-12-03T08:59:08Z",
             "open_issues": 0,
             "owner": "MrPigss",
             "repo": "Reseam-DuoPatch",
@@ -20508,7 +20535,7 @@
             "id": 1454807011,
             "language": "Java",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-30T15:52:53Z",
+            "last_commit": "2026-12-03T04:04:50Z",
             "open_issues": 0,
             "owner": "Qutaiba-Khader",
             "repo": "stremio-ambient-patches",
@@ -21264,7 +21291,7 @@
             "id": 1406631694,
             "language": "Kotlin",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-01T21:07:08Z",
+            "last_commit": "2026-12-02T14:59:47Z",
             "open_issues": 5,
             "owner": "Lumi-01",
             "repo": "dcinside-personal-patches",
@@ -21285,7 +21312,7 @@
             "id": 1472257969,
             "language": "Kotlin",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-01T15:51:37Z",
+            "last_commit": "2026-12-02T23:16:59Z",
             "open_issues": 0,
             "owner": "heltonricardo",
             "repo": "morphe-patches",
@@ -21315,48 +21342,6 @@
             "open_issues": 3,
             "owner": "1-Felix",
             "repo": "jimaku-patches",
-            "stars": 1,
-            "topics": []
-          },
-          "first_seen": "2026-11-26T18:40:18.503Z"
-        },
-        {
-          "node_type": "item",
-          "title": "M3-Redesign",
-          "description": "iAmGodKiller/M3-Redesign",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "M3-Redesign",
-            "homepage": null,
-            "id": 1469640942,
-            "language": "Java",
-            "license": "NOASSERTION",
-            "last_commit": "2026-12-02T04:18:11Z",
-            "open_issues": 0,
-            "owner": "iAmGodKiller",
-            "repo": "M3-Redesign",
-            "stars": 1,
-            "topics": []
-          },
-          "first_seen": "2026-11-26T18:40:18.503Z"
-        },
-        {
-          "node_type": "item",
-          "title": "morphe-patches-smtgpm",
-          "description": "smtgpm/morphe-patches-smtgpm",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": null,
-            "homepage": null,
-            "id": 1470038851,
-            "language": "Kotlin",
-            "license": "GPL-3.0",
-            "last_commit": "2026-12-01T22:28:46Z",
-            "open_issues": 3,
-            "owner": "smtgpm",
-            "repo": "morphe-patches-smtgpm",
             "stars": 1,
             "topics": []
           },
@@ -21431,7 +21416,7 @@
           "description": "oscski/morphe-patches",
           "children": [],
           "repo_info": {
-            "archived": false,
+            "archived": true,
             "description": "Patches for Morphe",
             "homepage": null,
             "id": 1275801971,
@@ -21737,7 +21722,7 @@
             "id": 1473063077,
             "language": "Java",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-28T15:07:13Z",
+            "last_commit": "2026-12-02T15:06:43Z",
             "open_issues": 0,
             "owner": "big1mosha",
             "repo": "ytmusic-selfhost-scrobble",
@@ -21800,8 +21785,8 @@
             "id": 1474311410,
             "language": "Kotlin",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-01T23:26:19Z",
-            "open_issues": 5,
+            "last_commit": "2026-12-03T03:45:41Z",
+            "open_issues": 3,
             "owner": "RyuuseiAkira",
             "repo": "locket-patches",
             "stars": 1,
@@ -21989,7 +21974,7 @@
             "id": 1475965414,
             "language": "Java",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-01T13:07:42Z",
+            "last_commit": "2026-12-03T01:47:26Z",
             "open_issues": 5,
             "owner": "richomeless",
             "repo": "x-swipe-patch",
@@ -21997,29 +21982,6 @@
             "topics": []
           },
           "first_seen": "2026-11-29T17:12:54.929Z"
-        },
-        {
-          "node_type": "item",
-          "title": "aura-vinland-mobile",
-          "description": "GiulioFreitaS/aura-vinland-mobile",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Tema AURA Vinland para o Spotify no Android com Spicetify e Morphe.",
-            "homepage": null,
-            "id": 1476335461,
-            "language": "Java",
-            "license": null,
-            "last_commit": "2026-11-29T07:06:52Z",
-            "open_issues": 0,
-            "owner": "GiulioFreitaS",
-            "repo": "aura-vinland-mobile",
-            "stars": 1,
-            "topics": [
-              "spicetify-themes"
-            ]
-          },
-          "first_seen": "2026-11-30T21:41:44.104Z"
         },
         {
           "node_type": "item",
@@ -22159,7 +22121,7 @@
             "id": 1477100953,
             "language": "Kotlin",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-30T09:19:50Z",
+            "last_commit": "2026-12-02T18:23:44Z",
             "open_issues": 0,
             "owner": "V1b3Harshal",
             "repo": "morphe-patches",
@@ -22186,8 +22148,8 @@
             "id": 1463045233,
             "language": "Java",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-30T18:41:28Z",
-            "open_issues": 0,
+            "last_commit": "2026-12-02T11:54:17Z",
+            "open_issues": 1,
             "owner": "HaoDH",
             "repo": "vbook-patche",
             "stars": 1,
@@ -22742,7 +22704,7 @@
             "open_issues": 4,
             "owner": "NexAlloy",
             "repo": "NexAlloy",
-            "stars": 3215,
+            "stars": 3217,
             "topics": [
               "android",
               "morphe",
@@ -22788,11 +22750,11 @@
             "id": 1075242574,
             "language": "Kotlin",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-02T02:22:16Z",
+            "last_commit": "2026-12-03T03:58:08Z",
             "open_issues": 28,
             "owner": "Jman-Github",
             "repo": "Universal-Patch-Manager",
-            "stars": 1472,
+            "stars": 1482,
             "topics": [
               "android",
               "apk",
@@ -22824,7 +22786,7 @@
             "open_issues": 1,
             "owner": "Jman-Github",
             "repo": "Patch-Bundle-Registry",
-            "stars": 742,
+            "stars": 746,
             "topics": [
               "api",
               "database",
@@ -22853,11 +22815,11 @@
             "id": 1317816289,
             "language": "Kotlin",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-30T21:37:57Z",
-            "open_issues": 16,
+            "last_commit": "2026-12-02T21:02:19Z",
+            "open_issues": 15,
             "owner": "rushiranpise",
             "repo": "helper-for-morphe",
-            "stars": 603,
+            "stars": 617,
             "topics": []
           },
           "first_seen": "2026-08-28T20:26:15.028Z"
@@ -22919,7 +22881,7 @@
             "open_issues": 7,
             "owner": "Valenced",
             "repo": "valenced",
-            "stars": 299,
+            "stars": 302,
             "topics": [
               "android",
               "discord",
@@ -22987,11 +22949,11 @@
             "id": 1427389017,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-12-01T17:50:25Z",
+            "last_commit": "2026-12-03T05:52:31Z",
             "open_issues": 8,
             "owner": "holjab",
             "repo": "AutoMorph",
-            "stars": 226,
+            "stars": 225,
             "topics": []
           },
           "first_seen": "2026-10-25T13:23:49.849Z"
@@ -23012,7 +22974,7 @@
             "open_issues": 0,
             "owner": "selfmusing",
             "repo": "RVX-Lite-Modules",
-            "stars": 226,
+            "stars": 225,
             "topics": []
           },
           "first_seen": "2026-08-28T20:26:15.028Z"
@@ -23445,10 +23407,10 @@
             "language": "Shell",
             "license": "GPL-3.0",
             "last_commit": "2026-12-01T16:07:23Z",
-            "open_issues": 3,
+            "open_issues": 2,
             "owner": "j-hc",
             "repo": "revanced-magisk-module",
-            "stars": 7747,
+            "stars": 7751,
             "topics": [
               "magisk",
               "module",
@@ -23475,7 +23437,7 @@
             "open_issues": 4,
             "owner": "NoName-exe",
             "repo": "revanced-extended",
-            "stars": 4265,
+            "stars": 4264,
             "topics": [
               "magisk",
               "magisk-module",
@@ -23500,11 +23462,11 @@
             "id": 609906498,
             "language": "Shell",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-26T12:04:03Z",
-            "open_issues": 12,
+            "last_commit": "2026-12-03T05:24:55Z",
+            "open_issues": 19,
             "owner": "FiorenMas",
             "repo": "Revanced-And-Revanced-Extended-Non-Root",
-            "stars": 2858,
+            "stars": 2862,
             "topics": []
           },
           "first_seen": "2026-08-28T20:26:15.028Z"
@@ -23543,10 +23505,10 @@
             "language": "Python",
             "license": "GPL-3.0",
             "last_commit": "2026-12-01T22:03:47Z",
-            "open_issues": 94,
+            "open_issues": 93,
             "owner": "RookieEnough",
             "repo": "Morphe-AutoBuilds",
-            "stars": 1262,
+            "stars": 1266,
             "topics": [
               "android",
               "automation",
@@ -23651,7 +23613,7 @@
             "id": 524139377,
             "language": "Python",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-01T10:23:44Z",
+            "last_commit": "2026-12-02T10:36:54Z",
             "open_issues": 2,
             "owner": "nikhilbadyal",
             "repo": "docker-py-revanced",
@@ -23687,7 +23649,7 @@
             "open_issues": 0,
             "owner": "peternmuller",
             "repo": "revanced-morphe-builder",
-            "stars": 300,
+            "stars": 301,
             "topics": [
               "apk",
               "extended",
@@ -24022,7 +23984,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T06:12:31.823Z",
+    "last_updated": "2026-12-03T10:43:58.152Z",
     "original_repository_info": {
       "archived": false,
       "description": "Android application patching ecosystems built around ReVanced, Morphe, Reseam, and compatible community tooling.",
@@ -24030,7 +23992,7 @@
       "id": 841485399,
       "language": "Python",
       "license": "Unlicense",
-      "last_commit": "2026-12-02T01:36:02Z",
+      "last_commit": "2026-12-03T08:34:39Z",
       "open_issues": 0,
       "owner": "Jman-Github",
       "repo": "Awesome-Android-Patching",
@@ -24046,7 +24008,7 @@
         "revanced-extended"
       ]
     },
-    "original_repository_sha": "8154e962d4e0995bd0849f78b8d64dc95924a6ab",
+    "original_repository_sha": "2d177d9a725bcda3dfa57f7043f6ec27c602942f",
     "enhanced_repository": "enhansome/enhansome-Awesome-ReVanced",
     "enhanced_repository_description": null,
     "title": "Awesome Android Patching with stars"
